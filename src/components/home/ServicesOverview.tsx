@@ -437,6 +437,59 @@ export function ServicesOverview() {
             </div>
           </div>
         </ScrollReveal>
+
+        {/* Security Staffing & Premises Access Control Highlight */}
+        <ScrollReveal delay={450}>
+          <div className="mt-8 bg-white border border-[#E5E7EB] rounded p-6 sm:p-8 shadow-xs">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#E5E7EB]">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#B99656]">
+                  Premises Security &amp; Vigilance
+                </span>
+                <h3 className="text-lg font-bold text-[#142B45] mt-1" style={{ fontFamily: "var(--font-heading)" }}>
+                  Commercial Security Personnel &amp; Access Control
+                </h3>
+                <p className="text-xs text-[#6B7280] mt-1">
+                  Uniformed gate security guards, visitor access management, facility perimeter patrol, and premises vigilance.
+                </p>
+              </div>
+              <Link
+                href="/services#security-services"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#142B45] hover:text-[#B99656] transition-colors uppercase tracking-wider shrink-0"
+              >
+                View Security Details &rarr;
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-6">
+              <Link href="/services#security-services" className="relative rounded overflow-hidden group h-52 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/security/security-gate-guard-entrance.jpg"
+                  alt="Premises Access Control & Gate Security Officer"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Gate Access Control &amp; Guard Staffing</p>
+                  <p className="text-[10px] text-gray-200">Entry barrier monitoring, visitor logging &amp; checkpoint security</p>
+                </div>
+              </Link>
+
+              <Link href="/services#security-services" className="relative rounded overflow-hidden group h-52 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/security/security-patrol-commercial-perimeter.jpg"
+                  alt="Commercial Perimeter Patrol & Vigilance"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Perimeter Patrol &amp; Property Vigilance</p>
+                  <p className="text-[10px] text-gray-200">Commercial grounds patrol, deterrence &amp; asset protection</p>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   );

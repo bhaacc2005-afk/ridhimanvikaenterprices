@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { services, transportGallery, manpowerGallery, housekeepingGallery, civilGallery, electricalGallery, medicalGallery } from "@/data/services";
+import { services, transportGallery, manpowerGallery, housekeepingGallery, civilGallery, electricalGallery, medicalGallery, securityGallery } from "@/data/services";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { Button } from "@/components/ui/Button";
-import { CheckCircle2, ArrowRight, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stethoscope } from "lucide-react";
+import { CheckCircle2, ArrowRight, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stethoscope, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Official Business Activities & Services | M/S Ridhimanvika Enterprises",
@@ -552,6 +552,73 @@ export default function ServicesPage() {
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
               Request Medical Services Consultation
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Security Staffing & Premises Access Control Showcase */}
+      <section className="py-20 bg-white border-t border-[#E5E7EB]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <span className="gold-accent mx-auto mb-4" />
+            <h2
+              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              Commercial Security Staffing &amp; Access Management
+            </h2>
+            <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
+              Trained security personnel deployment, gate access control, visitor monitoring, and perimeter vigilance for commercial establishments and facilities.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            {securityGallery.map((item, idx) => (
+              <div
+                key={idx}
+                className="bg-white border border-[#E5E7EB] rounded overflow-hidden shadow-xs hover:border-[#142B45] transition-all duration-300 flex flex-col group"
+              >
+                <div className="relative h-64 overflow-hidden bg-gray-100">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/70 via-transparent to-transparent opacity-80" />
+                  <span className="absolute bottom-3 left-3 bg-[#142B45]/90 text-white text-[11px] font-semibold px-2.5 py-1 rounded">
+                    {item.category}
+                  </span>
+                </div>
+                <div className="p-6 flex-1 flex flex-col justify-between">
+                  <div>
+                    <h3 className="text-base font-bold text-[#142B45] mb-2 leading-snug">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs text-[#6B7280] leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+                  <div className="mt-5 pt-4 border-t border-[#E5E7EB] flex items-center justify-between">
+                    <span className="text-[11px] font-semibold text-[#B99656]">Security Deployment</span>
+                    <Shield size={16} className="text-[#142B45]" />
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-12 bg-[#F5F6F7] border border-[#E5E7EB] rounded p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 max-w-5xl mx-auto">
+            <div className="space-y-1">
+              <h4 className="text-base font-bold text-[#142B45]">
+                Require Professional Security Staffing for Your Premises?
+              </h4>
+              <p className="text-xs text-[#6B7280]">
+                We coordinate security guards, entrance gate access management, and facility vigilance subject to applicable regulatory standards.
+              </p>
+            </div>
+            <Button href="/contact" variant="primary" size="md" className="shrink-0">
+              Request Security Staffing
             </Button>
           </div>
         </div>

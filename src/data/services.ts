@@ -114,6 +114,9 @@ export const services: Service[] = [
     fullDescription:
       "Ridhimanvika Enterprises provides security staffing services for commercial premises, offices, and establishments. We deploy security personnel to support the safety and access management requirements of our clients.\n\nOur security services include the supply of trained security staff for commercial premises, institutional facilities, and project sites. All security services are provided subject to applicable licences, regulatory approvals, and legal requirements.\n\nWe coordinate with clients to understand their specific security requirements and deploy appropriate personnel accordingly.",
     icon: "Shield",
+    image: "/images/security/security-gate-guard-entrance.jpg",
+    imageAlt: "Uniformed Security Personnel & Gate Access Management",
+    imageTag: "Premises Security & Access Control",
     features: [
       "Security personnel supply for establishments",
       "Commercial premises security staffing",
@@ -220,6 +223,21 @@ export const civilGallery = [
     category: "Infrastructure Contracting",
     image: "/images/civil/civil-bridge-infrastructure.jpg",
     description: "Structural maintenance, elevated girder cabling, bridge inspection, and civil works on public transport corridors.",
+  },
+];
+
+export const securityGallery = [
+  {
+    title: "Premises Access Control & Gate Security",
+    category: "Access Management",
+    image: "/images/security/security-gate-guard-entrance.jpg",
+    description: "Uniformed security personnel stationed at entry gates, visitor logging, barrier monitoring, and access verification for facilities.",
+  },
+  {
+    title: "Commercial Perimeter Patrol & Vigilance",
+    category: "Commercial Security Staffing",
+    image: "/images/security/security-patrol-commercial-perimeter.jpg",
+    description: "Routine perimeter rounds, property vigilance, incident deterrence, and facility security coordination across commercial establishments.",
   },
 ];
 

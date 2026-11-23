@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { services, transportGallery, manpowerGallery, housekeepingGallery, civilGallery, electricalGallery } from "@/data/services";
+import { services, transportGallery, manpowerGallery, housekeepingGallery, civilGallery, electricalGallery, medicalGallery } from "@/data/services";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { Button } from "@/components/ui/Button";
-import { CheckCircle2, ArrowRight, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap } from "lucide-react";
+import { CheckCircle2, ArrowRight, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stethoscope } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Official Business Activities & Services | M/S Ridhimanvika Enterprises",
@@ -485,6 +485,73 @@ export default function ServicesPage() {
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
               Request Electrical Works Proposal
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Medical & Healthcare Services Showcase */}
+      <section className="py-20 bg-[#F5F6F7] border-t border-[#E5E7EB]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <span className="gold-accent mx-auto mb-4" />
+            <h2
+              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              style={{ fontFamily: "var(--font-heading)" }}
+            >
+              Medical &amp; Healthcare Support Services
+            </h2>
+            <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
+              Institutional ambulance fleet mobilization, emergency patient transfer support, critical care equipment logistics, and medical supplies distribution.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {medicalGallery.map((item, idx) => (
+              <div
+                key={idx}
+                className="bg-white border border-[#E5E7EB] rounded overflow-hidden shadow-xs hover:border-[#142B45] transition-all duration-300 flex flex-col group"
+              >
+                <div className="relative h-56 overflow-hidden bg-gray-100">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/70 via-transparent to-transparent opacity-80" />
+                  <span className="absolute bottom-3 left-3 bg-[#142B45]/90 text-white text-[11px] font-semibold px-2.5 py-1 rounded">
+                    {item.category}
+                  </span>
+                </div>
+                <div className="p-6 flex-1 flex flex-col justify-between">
+                  <div>
+                    <h3 className="text-base font-bold text-[#142B45] mb-2 leading-snug">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs text-[#6B7280] leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+                  <div className="mt-5 pt-4 border-t border-[#E5E7EB] flex items-center justify-between">
+                    <span className="text-[11px] font-semibold text-[#B99656]">Medical Support</span>
+                    <Stethoscope size={16} className="text-[#142B45]" />
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-12 bg-white border border-[#E5E7EB] rounded p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div className="space-y-1">
+              <h4 className="text-base font-bold text-[#142B45]">
+                Partner With Us for Healthcare Fleet &amp; Medical Logistics?
+              </h4>
+              <p className="text-xs text-[#6B7280]">
+                We coordinate institutional ambulance support, hospital fleet management, and medical equipment delivery to healthcare establishments.
+              </p>
+            </div>
+            <Button href="/contact" variant="primary" size="md" className="shrink-0">
+              Request Medical Services Consultation
             </Button>
           </div>
         </div>

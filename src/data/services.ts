@@ -168,12 +168,15 @@ export const services: Service[] = [
     fullDescription:
       "Our medical and surgical distribution services cover the supply of medical products, surgical equipment, and instruments to eligible institutions and healthcare organisations. We serve as a distribution partner for hospitals, clinics, and other healthcare facilities.\n\nWe coordinate the procurement, storage, and delivery of medical and surgical products with attention to handling requirements and delivery timelines. All distribution activities are conducted in accordance with applicable regulations and institutional procurement standards.",
     icon: "Stethoscope",
+    image: "/images/medical/medical-ambulance-fleet.jpg",
+    imageAlt: "Institutional Medical & Emergency Patient Transport Fleet",
+    imageTag: "Medical Distribution & Patient Transport",
     features: [
-      "Medical supplies distribution",
-      "Surgical equipment and instrument supply",
-      "Distribution to hospitals and healthcare institutions",
-      "Coordination of medical product procurement",
-      "Compliance with applicable distribution standards",
+      "Medical supplies & surgical product distribution",
+      "Institutional healthcare transport and fleet support",
+      "Supply to hospitals, clinics, and health institutions",
+      "Emergency medical equipment coordination",
+      "Compliance with applicable healthcare standards",
     ],
   },
 ];
@@ -280,5 +283,26 @@ export const housekeepingGallery = [
     category: "Institutional Support",
     image: "/images/housekeeping/housekeeping-transit-public.jpg",
     description: "Scheduled cleaning crews for transit hubs, educational institutions, government campuses, and public premises.",
+  },
+];
+
+export const medicalGallery = [
+  {
+    title: "Institutional Ambulance & Medical Fleet",
+    category: "Healthcare Fleet Logistics",
+    image: "/images/medical/medical-ambulance-fleet.jpg",
+    description: "Dedicated institutional ambulance vehicles, hospital fleet coordination, and patient transfer logistics.",
+  },
+  {
+    title: "Critical Care & Patient Monitoring Equipment",
+    category: "Medical Equipment Support",
+    image: "/images/medical/medical-emergency-care-interior.jpg",
+    description: "On-board life support instruments, vitals monitoring systems, oxygen delivery apparatus, and diagnostic equipment.",
+  },
+  {
+    title: "Emergency Patient Transfer & Healthcare Response",
+    category: "Healthcare Logistics",
+    image: "/images/medical/medical-patient-transport-response.jpg",
+    description: "Emergency gurney mobilization, rapid transit response, and coordinated healthcare transfer support.",
   },
 ];

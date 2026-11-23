@@ -371,6 +371,72 @@ export function ServicesOverview() {
             </div>
           </div>
         </ScrollReveal>
+
+        {/* Medical & Healthcare Support Highlight */}
+        <ScrollReveal delay={400}>
+          <div className="mt-8 bg-white border border-[#E5E7EB] rounded p-6 sm:p-8 shadow-xs">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#E5E7EB]">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#B99656]">
+                  Healthcare Support &amp; Distribution
+                </span>
+                <h3 className="text-lg font-bold text-[#142B45] mt-1" style={{ fontFamily: "var(--font-heading)" }}>
+                  Institutional Medical Services, Ambulance Fleet &amp; Logistics
+                </h3>
+                <p className="text-xs text-[#6B7280] mt-1">
+                  Ambulance fleet mobilization, critical care equipment logistics, emergency patient transfers, and medical supplies support.
+                </p>
+              </div>
+              <Link
+                href="/services#medical-surgical-distribution"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#142B45] hover:text-[#B99656] transition-colors uppercase tracking-wider shrink-0"
+              >
+                View Medical Details &rarr;
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-6">
+              <Link href="/services#medical-surgical-distribution" className="relative rounded overflow-hidden group h-44 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/medical/medical-ambulance-fleet.jpg"
+                  alt="Institutional Ambulance & Medical Fleet"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Ambulance Fleet &amp; Vehicles</p>
+                  <p className="text-[10px] text-gray-200">Institutional healthcare transport &amp; fleet operations</p>
+                </div>
+              </Link>
+
+              <Link href="/services#medical-surgical-distribution" className="relative rounded overflow-hidden group h-44 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/medical/medical-emergency-care-interior.jpg"
+                  alt="Critical Care & Patient Monitoring Equipment"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Emergency Medical Equipment</p>
+                  <p className="text-[10px] text-gray-200">Life support apparatus, vitals monitoring &amp; supplies</p>
+                </div>
+              </Link>
+
+              <Link href="/services#medical-surgical-distribution" className="relative rounded overflow-hidden group h-44 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/medical/medical-patient-transport-response.jpg"
+                  alt="Emergency Patient Transfer & Healthcare Response"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Patient Transfer Coordination</p>
+                  <p className="text-[10px] text-gray-200">24/7 hospital mobilization &amp; healthcare support</p>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   );

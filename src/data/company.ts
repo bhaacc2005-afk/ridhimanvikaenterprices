@@ -17,9 +17,15 @@ export const companyInfo = {
     { name: "Bhookya Ganapathi", share: "50%" },
     { name: "Eslavath Sumalatha", share: "50%" },
   ],
-  phone: process.env.NEXT_PUBLIC_COMPANY_PHONE || "+91-XXXXX-XXXXX",
-  email: process.env.NEXT_PUBLIC_COMPANY_EMAIL || "info@ridhimanvika.com",
+  phone: process.env.NEXT_PUBLIC_COMPANY_PHONE || "+91 94918 35555",
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "+91 94918 35555",
+  email: process.env.NEXT_PUBLIC_COMPANY_EMAIL || "ridhimanvikaenterprises@gmail.com",
 };
+
+export function getWhatsAppUrl(phone = companyInfo.whatsapp, message = "Hello M/S Ridhimanvika Enterprises, I would like to enquire about your services.") {
+  const digits = phone.replace(/\D/g, "");
+  return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+}
 
 export const navigationLinks = [
   { label: "Home", href: "/" },

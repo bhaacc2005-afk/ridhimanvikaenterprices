@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { companyInfo, navigationLinks } from "@/data/company";
+import { companyInfo, navigationLinks, getWhatsAppUrl } from "@/data/company";
 import { services } from "@/data/services";
+import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { MapPin, Phone, Mail } from "lucide-react";
 
 export function Footer() {
@@ -92,11 +93,26 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-gray-400 text-sm">
                 <Phone size={16} className="mt-0.5 shrink-0 text-gold" />
-                <span>{companyInfo.phone}</span>
+                <a href={`tel:${companyInfo.phone}`} className="hover:text-white transition-colors">
+                  {companyInfo.phone}
+                </a>
+              </li>
+              <li className="flex items-start gap-2 text-gray-400 text-sm">
+                <WhatsAppIcon size={16} className="mt-0.5 shrink-0 fill-[#25D366]" />
+                <a
+                  href={getWhatsAppUrl(companyInfo.whatsapp)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#25D366] transition-colors"
+                >
+                  WhatsApp: {companyInfo.whatsapp}
+                </a>
               </li>
               <li className="flex items-start gap-2 text-gray-400 text-sm">
                 <Mail size={16} className="mt-0.5 shrink-0 text-gold" />
-                <span>{companyInfo.email}</span>
+                <a href={`mailto:${companyInfo.email}`} className="hover:text-white transition-colors">
+                  {companyInfo.email}
+                </a>
               </li>
             </ul>
             <div className="mt-6 pt-6 border-t border-gray-700">

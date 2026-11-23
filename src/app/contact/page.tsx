@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { companyInfo } from "@/data/company";
+import { companyInfo, getWhatsAppUrl } from "@/data/company";
+import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { MapPin, Phone, Mail, Building, FileText, Clock, Users, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -57,38 +58,57 @@ export default function ContactPage() {
               </div>
 
               {/* Direct Tap Action Cards */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <a
                   href={`tel:${companyInfo.phone}`}
-                  className="p-6 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] transition-all group flex flex-col justify-between"
+                  className="p-5 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] transition-all group flex flex-col justify-between"
                 >
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="w-12 h-12 rounded bg-[#142B45]/5 flex items-center justify-center text-[#142B45] group-hover:bg-[#142B45] group-hover:text-white transition-colors">
-                      <Phone size={22} />
+                  <div className="flex items-center justify-between mb-3">
+                    <div className="w-10 h-10 rounded bg-[#142B45]/5 flex items-center justify-center text-[#142B45] group-hover:bg-[#142B45] group-hover:text-white transition-colors">
+                      <Phone size={20} />
                     </div>
-                    <ArrowUpRight size={18} className="text-[#6B7280] group-hover:text-[#142B45] transition-colors" />
+                    <ArrowUpRight size={16} className="text-[#6B7280] group-hover:text-[#142B45] transition-colors" />
                   </div>
                   <div>
-                    <span className="text-xs font-semibold uppercase tracking-wider text-[#B99656]">Telephone Call</span>
-                    <h3 className="text-base font-bold text-[#142B45] mt-1">{companyInfo.phone}</h3>
-                    <p className="text-xs text-[#6B7280] mt-1">Tap to dial management directly</p>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-[#B99656]">Telephone</span>
+                    <h3 className="text-sm font-bold text-[#142B45] mt-0.5">{companyInfo.phone}</h3>
+                    <p className="text-[11px] text-[#6B7280] mt-1">Tap to call</p>
+                  </div>
+                </a>
+
+                <a
+                  href={getWhatsAppUrl(companyInfo.whatsapp)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-5 bg-[#25D366]/5 border border-[#25D366]/30 rounded hover:border-[#25D366] transition-all group flex flex-col justify-between"
+                >
+                  <div className="flex items-center justify-between mb-3">
+                    <div className="w-10 h-10 rounded bg-[#25D366] flex items-center justify-center text-white group-hover:bg-[#20ba5a] transition-colors shadow-xs">
+                      <WhatsAppIcon size={20} className="fill-white" />
+                    </div>
+                    <ArrowUpRight size={16} className="text-[#25D366] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#25D366]">WhatsApp Chat</span>
+                    <h3 className="text-sm font-bold text-[#142B45] mt-0.5">{companyInfo.whatsapp}</h3>
+                    <p className="text-[11px] text-[#25D366] font-medium mt-1">Tap to open chat &rarr;</p>
                   </div>
                 </a>
 
                 <a
                   href={`mailto:${companyInfo.email}?subject=Service%20Requirement%20Enquiry`}
-                  className="p-6 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] transition-all group flex flex-col justify-between"
+                  className="p-5 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] transition-all group flex flex-col justify-between"
                 >
-                  <div className="flex items-center justify-between mb-4">
-                    <div className="w-12 h-12 rounded bg-[#142B45]/5 flex items-center justify-center text-[#142B45] group-hover:bg-[#142B45] group-hover:text-white transition-colors">
-                      <Mail size={22} />
+                  <div className="flex items-center justify-between mb-3">
+                    <div className="w-10 h-10 rounded bg-[#142B45]/5 flex items-center justify-center text-[#142B45] group-hover:bg-[#142B45] group-hover:text-white transition-colors">
+                      <Mail size={20} />
                     </div>
-                    <ArrowUpRight size={18} className="text-[#6B7280] group-hover:text-[#142B45] transition-colors" />
+                    <ArrowUpRight size={16} className="text-[#6B7280] group-hover:text-[#142B45] transition-colors" />
                   </div>
                   <div>
-                    <span className="text-xs font-semibold uppercase tracking-wider text-[#B99656]">Official Email</span>
-                    <h3 className="text-base font-bold text-[#142B45] mt-1 break-all">{companyInfo.email}</h3>
-                    <p className="text-xs text-[#6B7280] mt-1">Tap to write with project details</p>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-[#B99656]">Official Email</span>
+                    <h3 className="text-sm font-bold text-[#142B45] mt-0.5 break-all">{companyInfo.email}</h3>
+                    <p className="text-[11px] text-[#6B7280] mt-1">Tap to write</p>
                   </div>
                 </a>
               </div>

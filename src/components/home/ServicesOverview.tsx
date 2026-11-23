@@ -305,6 +305,72 @@ export function ServicesOverview() {
             </div>
           </div>
         </ScrollReveal>
+
+        {/* Electrical Installation & Contract Works Highlight */}
+        <ScrollReveal delay={350}>
+          <div className="mt-8 bg-white border border-[#E5E7EB] rounded p-6 sm:p-8 shadow-xs">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#E5E7EB]">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#B99656]">
+                  Electrical Contracting
+                </span>
+                <h3 className="text-lg font-bold text-[#142B45] mt-1" style={{ fontFamily: "var(--font-heading)" }}>
+                  Industrial Switchboards, Distribution Panels &amp; Wiring
+                </h3>
+                <p className="text-xs text-[#6B7280] mt-1">
+                  Power distribution boards, routine breaker testing, load maintenance, and commercial electrical contract works.
+                </p>
+              </div>
+              <Link
+                href="/services#electrical-contract-works"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#142B45] hover:text-[#B99656] transition-colors uppercase tracking-wider shrink-0"
+              >
+                View Electrical Details &rarr;
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-6">
+              <Link href="/services#electrical-contract-works" className="relative rounded overflow-hidden group h-44 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/electrical/electrical-panel-switchboard-wiring.jpg"
+                  alt="Industrial Electrical Distribution Panel Wiring"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Switchboard &amp; Panel Wiring</p>
+                  <p className="text-[10px] text-gray-200">Main distribution boards &amp; busbar routing</p>
+                </div>
+              </Link>
+
+              <Link href="/services#electrical-contract-works" className="relative rounded overflow-hidden group h-44 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/electrical/electrical-testing-distribution-board.jpg"
+                  alt="Circuit Testing & Distribution Board Maintenance"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Circuit Diagnostics &amp; Testing</p>
+                  <p className="text-[10px] text-gray-200">Breaker calibration &amp; line verification</p>
+                </div>
+              </Link>
+
+              <Link href="/services#electrical-contract-works" className="relative rounded overflow-hidden group h-44 bg-gray-100 border border-[#E5E7EB]">
+                <img
+                  src="/images/electrical/electrical-industrial-maintenance-meter.jpg"
+                  alt="Industrial Electrical Upkeep & Control Systems"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/85 via-[#142B45]/25 to-transparent" />
+                <div className="absolute bottom-3 left-3 right-3">
+                  <p className="text-xs font-bold text-white">Load Testing &amp; Safety Audits</p>
+                  <p className="text-[10px] text-gray-200">Preventative maintenance &amp; control upkeep</p>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   );

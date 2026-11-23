@@ -130,6 +130,9 @@ export const services: Service[] = [
     fullDescription:
       "Our electrical contract works division handles electrical installation, wiring, and maintenance projects for commercial buildings, institutional facilities, and construction sites. We undertake electrical contracting assignments with attention to safety standards and professional workmanship.\n\nFrom new installations to maintenance and repair works, our electrical services cover a range of project requirements. We coordinate with clients and project teams to plan and execute electrical works within agreed timelines and specifications.",
     icon: "Zap",
+    image: "/images/electrical/electrical-panel-switchboard-wiring.jpg",
+    imageAlt: "Industrial Switchboard Wiring & Electrical Panel Works",
+    imageTag: "Electrical Contracting & Installation",
     features: [
       "Electrical installation for buildings and facilities",
       "Wiring and electrical system setup",
@@ -214,6 +217,27 @@ export const civilGallery = [
     category: "Infrastructure Contracting",
     image: "/images/civil/civil-bridge-infrastructure.jpg",
     description: "Structural maintenance, elevated girder cabling, bridge inspection, and civil works on public transport corridors.",
+  },
+];
+
+export const electricalGallery = [
+  {
+    title: "Switchboard & Distribution Panel Wiring",
+    category: "Commercial Electrical Contracting",
+    image: "/images/electrical/electrical-panel-switchboard-wiring.jpg",
+    description: "Industrial main switchboard setup, power distribution wiring, busbar connections, and circuit breaker installations.",
+  },
+  {
+    title: "Circuit Testing & Distribution Board Maintenance",
+    category: "Testing & Commissioning",
+    image: "/images/electrical/electrical-testing-distribution-board.jpg",
+    description: "Multimeter testing, line diagnostic inspections, breaker calibration, and electrical distribution upkeep.",
+  },
+  {
+    title: "Industrial Electrical Upkeep & Control Systems",
+    category: "Preventative Maintenance",
+    image: "/images/electrical/electrical-industrial-maintenance-meter.jpg",
+    description: "Voltage load testing, equipment control panel troubleshooting, and periodic safety audits for commercial premises.",
   },
 ];
 

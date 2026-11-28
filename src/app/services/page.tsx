@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { services, transportGallery, manpowerGallery, housekeepingGallery, civilGallery, electricalGallery, medicalGallery, securityGallery } from "@/data/services";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
+import { ServiceImageSlider } from "@/components/ui/ServiceImageSlider";
 import { Button } from "@/components/ui/Button";
 import { CheckCircle2, ArrowRight, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stethoscope, Shield } from "lucide-react";
 
@@ -68,10 +69,10 @@ export default function ServicesPage() {
             >
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-                  {/* Left Column: Heading, description, CTA */}
+                  {/* Left Column: Heading, description, highlights, CTA */}
                   <div className="lg:col-span-7">
                     <div className="flex items-center gap-3 mb-4">
-                      <div className="w-10 h-10 rounded bg-[#142B45] text-white flex items-center justify-center shrink-0">
+                      <div className="w-10 h-10 rounded bg-[#142B45] text-white flex items-center justify-center shrink-0 shadow-xs">
                         <ServiceIcon name={service.icon} size={20} />
                       </div>
                       <span className="text-xs font-bold uppercase tracking-wider text-[#B99656]">
@@ -80,59 +81,76 @@ export default function ServicesPage() {
                     </div>
 
                     <h2
-                      className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
+                      className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#142B45] tracking-tight leading-tight"
                       style={{ fontFamily: "var(--font-heading)" }}
                     >
                       {service.title}
                     </h2>
 
-                    <div className="mt-6 space-y-4 text-[#343A40] text-base leading-relaxed">
+                    <div className="mt-6 space-y-4 text-[#343A40] text-base md:text-lg leading-relaxed">
                       {service.fullDescription.split("\n\n").map((para, pIdx) => (
-                        <p key={pIdx} className={pIdx > 0 ? "text-[#6B7280]" : "font-medium text-[#343A40]"}>
+                        <p key={pIdx} className={pIdx === 0 ? "font-medium text-[#142B45] leading-relaxed" : "text-[#4B5563] text-sm md:text-base leading-relaxed"}>
                           {para}
                         </p>
                       ))}
                     </div>
 
-                    <div className="mt-8 flex items-center gap-4">
+                    {/* Quick Highlights Grid */}
+                    {service.highlights && service.highlights.length > 0 && (
+                      <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-3 p-4 bg-white rounded-lg border border-[#E5E7EB] shadow-xs">
+                        {service.highlights.map((h, hIdx) => (
+                          <div key={hIdx} className="space-y-0.5">
+                            <span className="text-[10px] font-bold uppercase tracking-wider text-[#B99656] block">
+                              {h.label}
+                            </span>
+                            <span className="text-xs font-semibold text-[#142B45] leading-snug block">
+                              {h.value}
+                            </span>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    {/* Operational Details Cards */}
+                    {service.operationalDetails && service.operationalDetails.length > 0 && (
+                      <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        {service.operationalDetails.map((op, opIdx) => (
+                          <div key={opIdx} className="p-3.5 bg-[#F5F6F7] rounded-lg border border-[#E5E7EB]">
+                            <h4 className="text-xs font-bold text-[#142B45] mb-1">{op.title}</h4>
+                            <p className="text-xs text-[#6B7280] leading-relaxed">{op.text}</p>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    <div className="mt-8 flex flex-wrap items-center gap-4">
                       <Button href={`/contact?service=${encodeURIComponent(service.title)}`} variant="primary" size="md">
                         Enquire About This Service
                       </Button>
                       <Link
-                        href="/contact"
-                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#142B45] hover:text-[#1C3A5C]"
+                        href={`/contact?service=${encodeURIComponent(service.title)}`}
+                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#142B45] hover:text-[#B99656] transition-colors"
                       >
                         Request Contract Details <ArrowRight size={14} />
                       </Link>
                     </div>
                   </div>
 
-                  {/* Right Column: Image (if available) & Capabilities Card */}
-                  <div className="lg:col-span-5 space-y-5">
-                    {/* Real Photography Image */}
-                    {service.image && (
-                      <div className="relative rounded overflow-hidden border border-[#E5E7EB] shadow-xs group bg-white">
-                        <img
-                          src={service.image}
-                          alt={service.imageAlt || service.title}
-                          className="w-full h-56 sm:h-64 object-cover transition-transform duration-500 group-hover:scale-105"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#142B45]/80 via-transparent to-transparent" />
-                        <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white text-xs">
-                          <span className="bg-[#142B45]/90 px-3 py-1 rounded font-medium backdrop-blur-xs">
-                            {service.imageTag || "Operational Showcase"}
-                          </span>
-                        </div>
-                      </div>
-                    )}
+                  {/* Right Column: Sliding Image Gallery & Capabilities Card */}
+                  <div className="lg:col-span-5 space-y-6">
+                    {/* Interactive Photo Slider */}
+                    <ServiceImageSlider
+                      images={service.images && service.images.length > 0 ? service.images : (service.image ? [{ url: service.image, alt: service.imageAlt || service.title, tag: service.imageTag || service.title }] : [])}
+                      title={service.title}
+                    />
 
                     {/* Capabilities Card */}
-                    <div className="bg-white border border-[#E5E7EB] rounded p-7 shadow-xs">
+                    <div className="bg-white border border-[#E5E7EB] rounded-lg p-6 md:p-7 shadow-xs">
                       <h3 className="text-sm font-bold text-[#142B45] uppercase tracking-wider mb-5 flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-[#B99656]" />
+                        <span className="w-2.5 h-2.5 rounded-full bg-[#B99656]" />
                         Key Scope &amp; Deliverables
                       </h3>
-                      <ul className="space-y-3.5">
+                      <ul className="space-y-3">
                         {service.features.map((feature, fIdx) => (
                           <li key={fIdx} className="flex items-start gap-3">
                             <CheckCircle2 size={17} className="text-[#B99656] mt-0.5 shrink-0" />
@@ -141,9 +159,9 @@ export default function ServicesPage() {
                         ))}
                       </ul>
 
-                      <div className="mt-8 pt-5 border-t border-[#E5E7EB]/80">
+                      <div className="mt-7 pt-5 border-t border-[#E5E7EB]/80">
                         <p className="text-xs text-[#6B7280] leading-relaxed">
-                          Engagement structure, pricing models, and service level agreements (SLAs) are customized based on project scope and contractual criteria.
+                          All contracts, rate quotes, and service level agreements (SLAs) are customized based on client requirements, operating volume, and compliance schedules.
                         </p>
                       </div>
                     </div>

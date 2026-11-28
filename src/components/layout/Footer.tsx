@@ -49,6 +49,14 @@ export function Footer() {
               ))}
               <li>
                 <Link
+                  href="/contact"
+                  className="text-gray-400 text-sm hover:text-white transition-colors duration-200"
+                >
+                  Contact Us
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/privacy-policy"
                   className="text-gray-400 text-sm hover:text-white transition-colors duration-200"
                 >

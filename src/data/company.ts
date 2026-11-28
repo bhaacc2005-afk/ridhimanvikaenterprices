@@ -32,7 +32,6 @@ export const navigationLinks = [
   { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Industries", href: "/industries" },
-  { label: "Contact", href: "/contact" },
 ];
 
 export const businessApproachSteps = [

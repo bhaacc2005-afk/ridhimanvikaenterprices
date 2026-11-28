@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { companyInfo, getWhatsAppUrl } from "@/data/company";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
+import { ContactForm } from "@/components/ui/ContactForm";
 import { MapPin, Phone, Mail, Building, FileText, Clock, Users, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -111,6 +112,26 @@ export default function ContactPage() {
                     <p className="text-[11px] text-[#6B7280] mt-1">Tap to write</p>
                   </div>
                 </a>
+              </div>
+
+              {/* Official Service Enquiry Form */}
+              <div className="bg-[#F5F6F7]/60 border border-[#E5E7EB] rounded-xl p-6 md:p-8 shadow-xs">
+                <div className="mb-6">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#B99656]">
+                    Online Requisition &amp; Tender Desk
+                  </span>
+                  <h3
+                    className="text-xl md:text-2xl font-bold text-[#142B45] mt-1"
+                    style={{ fontFamily: "var(--font-heading)" }}
+                  >
+                    Submit Your Service Requirement
+                  </h3>
+                  <p className="text-xs text-[#6B7280] mt-1.5 leading-relaxed">
+                    Fill in your project details below. Our managing partners will review your submission and respond with transparent scope, pricing, and execution schedules.
+                  </p>
+                </div>
+
+                <ContactForm />
               </div>
 
               {/* Engagement Process Information */}

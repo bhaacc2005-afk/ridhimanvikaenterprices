@@ -48,7 +48,7 @@ export const services: Service[] = [
         tag: "Last-Mile Distribution",
       },
       {
-        url: "/images/transport/commercial-logistics-trucks-depot.jpg",
+        url: "/images/transport/commercial-logistics-truck.jpg",
         alt: "Commercial Logistics Terminal & Trucks Depot",
         tag: "Logistics Hub & Depot",
       },
@@ -166,7 +166,7 @@ export const services: Service[] = [
         tag: "Consignment Logistics",
       },
       {
-        url: "/images/transport/commercial-logistics-trucks-depot.jpg",
+        url: "/images/transport/commercial-logistics-truck.jpg",
         alt: "Commercial Logistics Freight Terminal Hub",
         tag: "Terminal Hub Staging",
       },
@@ -269,7 +269,7 @@ export const services: Service[] = [
         tag: "Corporate Facility Janitorial",
       },
       {
-        url: "/images/housekeeping/housekeeping-transit-public-facility.jpg",
+        url: "/images/housekeeping/housekeeping-transit-public.jpg",
         alt: "High-Traffic Public Transit Facility Cleaning and Maintenance",
         tag: "High-Traffic Facility Care",
       },
@@ -372,7 +372,7 @@ export const services: Service[] = [
         tag: "Panel Wiring & Assembly",
       },
       {
-        url: "/images/electrical/electrical-industrial-maintenance-panel.jpg",
+        url: "/images/electrical/electrical-industrial-maintenance-meter.jpg",
         alt: "Industrial Electrical Maintenance & Substation Works",
         tag: "Substation Maintenance",
       },
@@ -580,7 +580,7 @@ export const electricalGallery = [
   {
     title: "Industrial Substation & Panel Maintenance",
     category: "Power Infrastructure AMC",
-    image: "/images/electrical/electrical-industrial-maintenance-panel.jpg",
+    image: "/images/electrical/electrical-industrial-maintenance-meter.jpg",
     description: "Preventative servicing, circuit breaker testing, busbar alignment, and industrial power distribution maintenance.",
   },
   {
@@ -643,7 +643,7 @@ export const housekeepingGallery = [
   {
     title: "High-Traffic Public Transit Sanitation",
     category: "Transit Facility Care",
-    image: "/images/housekeeping/housekeeping-transit-public-facility.jpg",
+    image: "/images/housekeeping/housekeeping-transit-public.jpg",
     description: "Continuous sanitation, concourse cleaning, waste management, and hygiene maintenance for high-footfall transit centers.",
   },
   {

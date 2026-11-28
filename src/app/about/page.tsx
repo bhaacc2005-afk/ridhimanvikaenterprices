@@ -4,12 +4,12 @@ import { companyInfo, businessApproachSteps } from "@/data/company";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { Button } from "@/components/ui/Button";
-import { ShieldCheck, Target, Eye, Users, FileCheck } from "lucide-react";
+import { ShieldCheck, Target, Eye, Building2, Phone, MessageSquare } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About Us & Corporate Profile | M/S Ridhimanvika Enterprises",
   description:
-    "Learn about M/S Ridhimanvika Enterprises (Firm Reg: 1744 of 2024, Telangana), a registered partnership firm in Bandlaguda, Rajendranagar, Hyderabad delivering multi-service contracting and business solutions.",
+    "Learn about M/S Ridhimanvika Enterprises in Bandlaguda, Rajendranagar, Hyderabad delivering multi-service contracting and business solutions.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/about",
   },
@@ -23,8 +23,7 @@ export default function AboutPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy-light/90 to-charcoal" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="gold-accent mb-4" />
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold mt-2 mb-3">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-gold mb-3">
               <Link href="/" className="hover:underline text-gray-300">Home</Link>
               <span className="text-gray-500">/</span>
               <span>About Us</span>
@@ -36,7 +35,7 @@ export default function AboutPage() {
               Corporate Overview &amp; Background
             </h1>
             <p className="mt-4 text-base md:text-lg text-gray-300 leading-relaxed">
-              Committed to responsible execution, dependable multi-sector coordination, and long-term organizational partnerships.
+              Committed to responsible execution, dependable multi-sector coordination  long-term organizational partnerships.
             </p>
           </div>
         </div>
@@ -47,76 +46,85 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7">
-              <span className="gold-accent mb-4" />
               <h2
-                className="text-2xl md:text-3xl font-bold text-navy mt-4 tracking-tight"
+                className="text-2xl md:text-3xl font-bold text-navy tracking-tight"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
                 A Structured Approach to Business Solutions
               </h2>
               <div className="mt-6 space-y-4 text-text-dark leading-relaxed">
                 <p>
-                  <strong>M/S Ridhimanvika Enterprises</strong> is a registered partnership firm constituted under the Indian Partnership Act, 1932, registered with the Registrar of Firms, Ranga Reddy District, Telangana (Registration No. 1744 of 2024).
+                  <strong>M/S Ridhimanvika Enterprises</strong> is a multi-sector contracting and service organization operating in Ranga Reddy District, Telangana.
                 </p>
                 <p className="text-text-muted">
-                  Commencing business on 15 May 2024, the firm was established to meet the multi-disciplinary operational and contracting needs of institutions, private enterprises, commercial premises, and governmental entities.
+                  Established to meet the multi-disciplinary operational and contracting needs of institutions, private enterprises, commercial premises  governmental entities.
                 </p>
                 <p className="text-text-muted">
-                  Unlike single-focus agencies, Ridhimanvika Enterprises coordinates diverse essential business verticals under one transparent corporate banner—ranging from transportation and manpower supply to specialized civil and electrical works, institutional housekeeping, security staffing, and medical product distribution.
+                  Unlike single-focus agencies, Ridhimanvika Enterprises coordinates diverse essential business verticals under one transparent corporate banner—ranging from transportation and manpower supply to specialized civil and electrical works, institutional housekeeping, security staffing  medical product distribution.
                 </p>
               </div>
 
-              {/* Partners Information */}
+              {/* Need Discussion Section */}
               <div className="mt-10 pt-8 border-t border-border">
-                <h3 className="text-lg font-semibold text-navy mb-4">
-                  Firm Structure &amp; Partners
+                <h3 className="text-lg font-semibold text-navy mb-2">
+                  Need Discussion?
                 </h3>
+                <p className="text-sm text-text-muted mb-4">
+                  Connect directly with our team to discuss your requirements, project scope  service enquiries.
+                </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {companyInfo.partners.map((partner) => (
-                    <div key={partner.name} className="bg-light-grey border border-border p-5 rounded">
-                      <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded bg-navy/10 flex items-center justify-center text-navy font-bold">
-                          <Users size={18} />
-                        </div>
-                        <div>
-                          <p className="font-semibold text-navy text-sm">{partner.name}</p>
-                          <p className="text-xs text-text-muted">Partner ({partner.share} Share)</p>
-                        </div>
+                  <a
+                    href={`tel:${companyInfo.phone}`}
+                    className="bg-light-grey border border-border p-5 rounded hover:border-navy/40 transition-colors block"
+                  >
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded bg-navy/10 flex items-center justify-center text-navy shrink-0">
+                        <Phone size={18} />
+                      </div>
+                      <div>
+                        <p className="font-semibold text-navy text-sm">Call Us Directly</p>
+                        <p className="text-xs text-text-muted">{companyInfo.phone}</p>
                       </div>
                     </div>
-                  ))}
+                  </a>
+                  <Link
+                    href="/contact"
+                    className="bg-light-grey border border-border p-5 rounded hover:border-navy/40 transition-colors block"
+                  >
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded bg-navy/10 flex items-center justify-center text-navy shrink-0">
+                        <MessageSquare size={18} />
+                      </div>
+                      <div>
+                        <p className="font-semibold text-navy text-sm">Discuss Requirements</p>
+                        <p className="text-xs text-text-muted">Submit an enquiry online &rarr;</p>
+                      </div>
+                    </div>
+                  </Link>
                 </div>
               </div>
             </div>
 
-            {/* Official Credentials Sidebar */}
+            {/* Corporate Overview Sidebar */}
             <div className="lg:col-span-5 bg-light-grey border border-border rounded p-8">
               <div className="flex items-center gap-3 pb-6 border-b border-border">
-                <FileCheck className="text-gold" size={24} />
+                <Building2 className="text-gold" size={24} />
                 <h3 className="text-base font-bold text-navy uppercase tracking-wider">
-                  Verified Registrations
+                  Corporate Overview
                 </h3>
               </div>
               <dl className="divide-y divide-border/60 mt-4 text-sm">
                 <div className="py-3">
-                  <dt className="text-text-muted text-xs uppercase font-medium">Registered Name</dt>
+                  <dt className="text-text-muted text-xs uppercase font-medium">Organization Name</dt>
                   <dd className="text-navy font-semibold mt-0.5">{companyInfo.registeredName}</dd>
                 </div>
                 <div className="py-3">
-                  <dt className="text-text-muted text-xs uppercase font-medium">Registration Authority</dt>
-                  <dd className="text-navy font-semibold mt-0.5">{companyInfo.registrationAuthority}</dd>
+                  <dt className="text-text-muted text-xs uppercase font-medium">Service Verticals</dt>
+                  <dd className="text-navy font-semibold mt-0.5">9+ Core Contracting &amp; Service Divisions</dd>
                 </div>
                 <div className="py-3">
-                  <dt className="text-text-muted text-xs uppercase font-medium">Firm Reg Number</dt>
-                  <dd className="text-navy font-semibold mt-0.5">{companyInfo.registrationNumber}</dd>
-                </div>
-                <div className="py-3">
-                  <dt className="text-text-muted text-xs uppercase font-medium">Firm Structure</dt>
-                  <dd className="text-navy font-semibold mt-0.5">{companyInfo.firmType}</dd>
-                </div>
-                <div className="py-3">
-                  <dt className="text-text-muted text-xs uppercase font-medium">Commencement Date</dt>
-                  <dd className="text-navy font-semibold mt-0.5">{companyInfo.commencementDate}</dd>
+                  <dt className="text-text-muted text-xs uppercase font-medium">Service Coverage</dt>
+                  <dd className="text-navy font-semibold mt-0.5">Hyderabad, Telangana &amp; Pan-India</dd>
                 </div>
                 <div className="py-3">
                   <dt className="text-text-muted text-xs uppercase font-medium">Principal Place of Business</dt>
@@ -142,7 +150,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg font-bold text-navy mb-3">Statutory &amp; Quality Compliance</h3>
               <p className="text-text-muted text-sm leading-relaxed">
-                We operate strictly within verified regulatory frameworks, prioritizing legitimate permits, appropriate staffing licenses, and statutory adherence across all contracts.
+                We operate strictly within verified regulatory frameworks, prioritizing legitimate permits, appropriate staffing licenses  statutory adherence across all contracts.
               </p>
             </div>
             <div className="bg-white border border-border rounded p-8">
@@ -151,7 +159,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg font-bold text-navy mb-3">Professional Coordination</h3>
               <p className="text-text-muted text-sm leading-relaxed">
-                Whether supplying logistics trucks, mobilizing workforce contingents, or executing electrical installations, we assign dedicated operational points of contact.
+                Whether supplying logistics trucks, mobilizing workforce contingents  executing electrical installations, we assign dedicated operational points of contact.
               </p>
             </div>
             <div className="bg-white border border-border rounded p-8">
@@ -160,7 +168,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg font-bold text-navy mb-3">Direct Accountability</h3>
               <p className="text-text-muted text-sm leading-relaxed">
-                Being partner-led, client partners interface directly with firm management, ensuring swift decisions, transparent billing, and reliable escalation resolutions.
+                Clients interface directly with our management team, ensuring swift decisions, transparent billing  reliable escalation resolutions.
               </p>
             </div>
           </div>

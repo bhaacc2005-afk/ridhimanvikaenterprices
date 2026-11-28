@@ -21,9 +21,8 @@ export function Footer() {
               Ridhimanvika Enterprises
             </h3>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
-              A registered partnership firm providing multi-service contracting
-              and business solutions across transportation, manpower, facility
-              management, and more.
+              Providing multi-service contracting and business solutions across
+              transportation, manpower, facility management  more.
             </p>
             <div className="flex items-start gap-2 text-gray-400 text-sm">
               <MapPin size={16} className="mt-0.5 shrink-0 text-gold" />
@@ -123,13 +122,6 @@ export function Footer() {
                 </a>
               </li>
             </ul>
-            <div className="mt-6 pt-6 border-t border-gray-700">
-              <p className="text-gray-500 text-xs">
-                Registered Partnership Firm
-                <br />
-                Reg. No. {companyInfo.registrationNumber}
-              </p>
-            </div>
           </div>
         </div>
       </div>

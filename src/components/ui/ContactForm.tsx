@@ -133,7 +133,7 @@ ${formData.message || "I would like to enquire about your services."}`;
           <span className="font-mono font-bold text-[#142B45] bg-[#F5F6F7] px-2 py-0.5 rounded border border-[#E5E7EB]">
             {referenceId}
           </span>
-          . Our managing partners will review your requirements and respond promptly.
+          . Our team will review your requirements and respond promptly.
         </p>
 
         {/* Immediate WhatsApp Connect Button */}
@@ -286,7 +286,7 @@ ${formData.message || "I would like to enquire about your services."}`;
           rows={5}
           value={formData.message}
           onChange={handleChange}
-          placeholder="Please describe project location, estimated fleet/labor requirements, expected timelines, or tender details..."
+          placeholder="Please describe project location, estimated fleet/labor requirements, expected timelines  tender details..."
           className="w-full px-4 py-2.5 rounded border border-[#E5E7EB] bg-white text-sm text-[#142B45] placeholder:text-[#6B7280]/60 focus:border-[#142B45] focus:ring-1 focus:ring-[#142B45] transition-colors resize-y"
         />
       </div>

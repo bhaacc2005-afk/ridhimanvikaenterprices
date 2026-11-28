@@ -27,7 +27,7 @@ export default function PrivacyPolicyPage() {
               Privacy Policy
             </h1>
             <p className="mt-2 text-sm text-gray-300">
-              Effective Date: May 15, 2024
+              Data Protection &amp; Confidentiality Policy
             </p>
           </div>
         </div>
@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage() {
               1. Introduction
             </h2>
             <p>
-              M/S Ridhimanvika Enterprises (&quot;the Firm&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) is a registered partnership firm located at H.No. 7-3-169, Gangamma Nilayam, Thirumala Garden, Bandlaguda, Rajendranagar, Ranga Reddy, Telangana. We are committed to safeguarding the privacy of business representatives, clients, and website visitors who engage with us.
+              M/S Ridhimanvika Enterprises (&quot;we&quot;, &quot;us&quot;  &quot;our&quot;) is located at H.No. 7-3-169, Gangamma Nilayam, Thirumala Garden, Bandlaguda, Rajendranagar, Ranga Reddy, Telangana. We are committed to safeguarding the privacy of business representatives, clients  website visitors who engage with us.
             </p>
           </div>
 
@@ -51,9 +51,9 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p>When you submit an enquiry through our corporate portal or communicate with us, we may collect:</p>
             <ul className="list-disc pl-5 mt-2 space-y-1 text-text-muted">
-              <li>Contact details: Name, designation, company or institutional affiliation, email address, and phone number.</li>
-              <li>Service requirements: Project descriptions, technical specifications, and location criteria.</li>
-              <li>Technical data: Standard server log parameters including IP address, browser type, and page access timestamps.</li>
+              <li>Contact details: Name, designation, company or institutional affiliation, email address  phone number.</li>
+              <li>Service requirements: Project descriptions, technical specifications  location criteria.</li>
+              <li>Technical data: Standard server log parameters including IP address, browser type  page access timestamps.</li>
             </ul>
           </div>
 
@@ -63,9 +63,9 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p>We process collected data exclusively for legitimate commercial purposes:</p>
             <ul className="list-disc pl-5 mt-2 space-y-1 text-text-muted">
-              <li>Responding to tenders, quotes, and contract feasibility enquiries.</li>
-              <li>Executing and coordinating contracted transport, manpower, or contracting works.</li>
-              <li>Fulfilling legal, statutory, and tax compliance obligations under Indian law.</li>
+              <li>Responding to tenders, quotes  contract feasibility enquiries.</li>
+              <li>Executing and coordinating contracted transport, manpower  contracting works.</li>
+              <li>Fulfilling legal, statutory  tax compliance obligations under Indian law.</li>
             </ul>
           </div>
 
@@ -74,7 +74,7 @@ export default function PrivacyPolicyPage() {
               4. Data Protection &amp; Confidentiality
             </h2>
             <p>
-              We implement reasonable security practices to protect client information against unauthorized access, loss, or misuse. We do not sell, rent, or trade personal or commercial contact information to third parties.
+              We implement reasonable security practices to protect client information against unauthorized access, loss  misuse. We do not sell, rent  trade personal or commercial contact information to third parties.
             </p>
           </div>
 
@@ -83,7 +83,7 @@ export default function PrivacyPolicyPage() {
               5. Statutory Disclosure
             </h2>
             <p>
-              Information may be disclosed to government bodies, regulatory authorities, or judicial entities only when strictly mandated under applicable legislation or legal proceedings.
+              Information may be disclosed to government bodies, regulatory authorities  judicial entities only when strictly mandated under applicable legislation or legal proceedings.
             </p>
           </div>
 

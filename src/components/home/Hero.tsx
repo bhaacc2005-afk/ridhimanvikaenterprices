@@ -21,8 +21,7 @@ export function Hero() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 lg:py-40">
         <div className="max-w-3xl">
-          <span className="gold-accent mb-4" />
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-white/10 border border-white/15 text-[#B99656] text-xs font-bold uppercase tracking-[0.18em] mb-4">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded bg-white/10 border border-white/15 text-[#B99656] text-sm sm:text-base md:text-lg lg:text-xl font-bold uppercase tracking-[0.12em] sm:tracking-[0.15em] mb-4">
             M/S Ridhimanvika Enterprises
           </div>
           <h1
@@ -39,7 +38,7 @@ export function Hero() {
             M/S Ridhimanvika Enterprises delivers integrated commercial transportation, road carrier solutions, manpower staffing, corporate housekeeping, security, electrical &amp; civil works across Telangana and India.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4">
-            <Button href="/contact" variant="gold" size="lg">
+            <Button href="/contact" variant="outline" size="lg">
               Discuss Your Requirements
             </Button>
             <Button href="/services" variant="outline" size="lg">

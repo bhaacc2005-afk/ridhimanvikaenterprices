@@ -15,9 +15,8 @@ export function ContactCTA() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <ScrollReveal>
-          <span className="gold-accent mx-auto mb-6" />
           <h2
-            className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mt-4 tracking-tight"
+            className="text-2xl md:text-3xl lg:text-4xl font-bold text-white tracking-tight"
             style={{ fontFamily: "var(--font-heading)", color: "#FFFFFF" }}
           >
             Ready to Discuss Your Requirements?

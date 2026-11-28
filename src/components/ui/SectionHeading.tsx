@@ -21,8 +21,7 @@ export function SectionHeading({
         className
       )}
     >
-      <span className={cn("gold-accent mb-4", align === "center" && "mx-auto")} />
-      <h2 className="text-3xl md:text-4xl font-bold text-navy mt-4 tracking-tight">
+      <h2 className="text-3xl md:text-4xl font-bold text-navy tracking-tight">
         {title}
       </h2>
       {subtitle && (

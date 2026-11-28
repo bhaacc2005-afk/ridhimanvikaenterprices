@@ -29,12 +29,14 @@ export function WhyChooseUs() {
             return (
               <ScrollReveal key={item.title} delay={index * 60}>
                 <div className="bg-white border border-border rounded p-7 h-full">
-                  <div className="w-9 h-9 rounded bg-navy/5 flex items-center justify-center mb-4">
-                    <Icon size={18} className="text-navy" />
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-9 h-9 rounded bg-navy/5 flex items-center justify-center shrink-0">
+                      <Icon size={18} className="text-navy" />
+                    </div>
+                    <h3 className="text-base font-semibold text-navy leading-snug">
+                      {item.title}
+                    </h3>
                   </div>
-                  <h3 className="text-base font-semibold text-navy mb-2">
-                    {item.title}
-                  </h3>
                   <p className="text-sm text-text-muted leading-relaxed">
                     {item.description}
                   </p>

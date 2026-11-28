@@ -3,13 +3,14 @@ import Link from "next/link";
 import { services, transportGallery, manpowerGallery, housekeepingGallery, civilGallery, electricalGallery, medicalGallery, securityGallery } from "@/data/services";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { ServiceImageSlider } from "@/components/ui/ServiceImageSlider";
+import { ServicesQuickNav } from "@/components/services/ServicesQuickNav";
 import { Button } from "@/components/ui/Button";
-import { CheckCircle2, ArrowRight, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stethoscope, Shield } from "lucide-react";
+import { CheckCircle2, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stethoscope, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Registered Business Activities & Services | M/S Ridhimanvika Enterprises",
+  title: "Business Activities & Services | M/S Ridhimanvika Enterprises",
   description:
-    "Comprehensive details on all 9 registered business activities of M/S Ridhimanvika Enterprises including transport, road carriers, GTA, manpower staffing, housekeeping, electrical, civil, and medical distribution.",
+    "Comprehensive details on all 9 business activities of M/S Ridhimanvika Enterprises including transport, road carriers, GTA, manpower staffing, housekeeping, electrical, civil  medical distribution.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/services",
   },
@@ -23,42 +24,28 @@ export default function ServicesPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#142B45] via-[#1C3A5C] to-[#252B33]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="gold-accent mb-4" />
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#B99656] mt-2 mb-3">
-              <Link href="/" className="hover:underline text-gray-300">Home</Link>
-              <span className="text-gray-500">/</span>
-              <span>Services</span>
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#B99656] mb-3">
+                <Link href="/" className="hover:underline text-gray-300">Home</Link>
+                <span className="text-gray-500">/</span>
+                <span>Services</span>
+              </div>
+              <h1
+                className="text-3xl md:text-5xl font-bold text-white tracking-tight leading-tight"
+                style={{ fontFamily: "var(--font-heading)", color: "#FFFFFF" }}
+              >
+                Business Activities &amp; Services
+              </h1>
+              <p className="mt-4 text-base md:text-lg text-gray-200 leading-relaxed">
+                Every service provided is executed with professional diligence, quality controls  responsible accountability.
+              </p>
             </div>
-            <h1
-              className="text-3xl md:text-5xl font-bold text-white tracking-tight leading-tight"
-              style={{ fontFamily: "var(--font-heading)", color: "#FFFFFF" }}
-            >
-              Registered Business Activities
-            </h1>
-            <p className="mt-4 text-base md:text-lg text-gray-200 leading-relaxed">
-              Every service provided is registered under our partnership deed, executed with professional diligence, quality controls, and responsible accountability.
-            </p>
           </div>
-        </div>
       </section>
 
       {/* Quick Jump Navigation (Responsive Scroll on Mobile & Laptop) */}
-      <nav className="bg-[#F5F6F7] border-b border-[#E5E7EB] sticky top-16 z-30 shadow-xs backdrop-blur-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ul className="flex items-center gap-2 sm:gap-6 overflow-x-auto py-2.5 sm:py-3 text-xs font-semibold text-[#6B7280]">
-            {services.map((svc) => (
-              <li key={svc.slug} className="shrink-0">
-                <a
-                  href={`#${svc.slug}`}
-                  className="hover:text-[#142B45] hover:bg-[#142B45]/5 px-2.5 py-1 rounded transition-colors block text-xs"
-                >
-                  {svc.title}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </nav>
+      <ServicesQuickNav
+        items={services.map((svc) => ({ slug: svc.slug, title: svc.title }))}
+      />
 
       {/* Detailed Services Listing */}
       <div className="divide-y divide-[#E5E7EB]">
@@ -84,15 +71,15 @@ export default function ServicesPage() {
                     </div>
 
                     <h2
-                      className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#142B45] tracking-tight leading-tight"
+                      className="text-3xl md:text-4xl lg:text-[2.625rem] font-extrabold text-[#142B45] tracking-tight leading-tight"
                       style={{ fontFamily: "var(--font-heading)" }}
                     >
                       {service.title}
                     </h2>
 
-                    <div className="mt-6 space-y-4 text-[#343A40] text-base md:text-lg leading-relaxed">
+                    <div className="mt-6 space-y-4 text-[#4B5563] text-base leading-relaxed">
                       {service.fullDescription.split("\n\n").map((para, pIdx) => (
-                        <p key={pIdx} className={pIdx === 0 ? "font-medium text-[#142B45] leading-relaxed" : "text-[#4B5563] text-sm md:text-base leading-relaxed"}>
+                        <p key={pIdx} className="text-[#4B5563] text-base leading-relaxed">
                           {para}
                         </p>
                       ))}
@@ -126,16 +113,10 @@ export default function ServicesPage() {
                       </div>
                     )}
 
-                    <div className="mt-8 flex flex-wrap items-center gap-4">
+                    <div className="mt-8">
                       <Button href={`/contact?service=${encodeURIComponent(service.title)}`} variant="primary" size="md">
-                        Enquire About This Service
+                        Contact for Service or Queries
                       </Button>
-                      <Link
-                        href={`/contact?service=${encodeURIComponent(service.title)}`}
-                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#142B45] hover:text-[#B99656] transition-colors"
-                      >
-                        Request Contract Details <ArrowRight size={14} />
-                      </Link>
                     </div>
                   </div>
 
@@ -164,7 +145,7 @@ export default function ServicesPage() {
 
                       <div className="mt-7 pt-5 border-t border-[#E5E7EB]/80">
                         <p className="text-xs text-[#6B7280] leading-relaxed">
-                          All contracts, rate quotes, and service level agreements (SLAs) are customized based on client requirements, operating volume, and compliance schedules.
+                          All contracts, rate quotes  service level agreements (SLAs) are customized based on client requirements, operating volume  compliance schedules.
                         </p>
                       </div>
                     </div>
@@ -180,15 +161,14 @@ export default function ServicesPage() {
       <section className="py-20 bg-white border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="gold-accent mx-auto mb-4" />
             <h2
-              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Transport &amp; Cargo Fleet Operations
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Comprehensive road transportation, logistics coordination, container freight handling, and scheduled cargo dispatches across business and institutional routes.
+              Comprehensive road transportation, logistics coordination, container freight handling  scheduled cargo dispatches across business and institutional routes.
             </p>
           </div>
 
@@ -233,7 +213,7 @@ export default function ServicesPage() {
                 Need Dedicated Fleet or Institutional Cargo Support?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We coordinate daily business routes, factory dispatches, institutional shuttles, and intermodal container freight.
+                We coordinate daily business routes, factory dispatches, institutional shuttles  intermodal container freight.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -247,15 +227,14 @@ export default function ServicesPage() {
       <section className="py-20 bg-[#F5F6F7] border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="gold-accent mx-auto mb-4" />
             <h2
-              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Workforce Deployment &amp; Staffing Operations
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Supplying skilled technicians, semi-skilled industrial workers, site construction crews, and supervisory personnel subject to actual availability and regulatory standards.
+              Supplying skilled technicians, semi-skilled industrial workers, site construction crews  supervisory personnel subject to actual availability and regulatory standards.
             </p>
           </div>
 
@@ -300,7 +279,7 @@ export default function ServicesPage() {
                 Require Manpower Staffing for Your Plant, Site or Facility?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We fulfill contract-based staffing needs, shift workforce management, and specialized project manpower requirements.
+                We fulfill contract-based staffing needs, shift workforce management  specialized project manpower requirements.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -314,15 +293,14 @@ export default function ServicesPage() {
       <section className="py-20 bg-white border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="gold-accent mx-auto mb-4" />
             <h2
-              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Commercial Housekeeping &amp; Facility Upkeep
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Office and commercial cleaning, facility maintenance, transit area sanitization, and professional housekeeping staff deployment across institutions.
+              Office and commercial cleaning, facility maintenance, transit area sanitization  professional housekeeping staff deployment across institutions.
             </p>
           </div>
 
@@ -367,7 +345,7 @@ export default function ServicesPage() {
                 Looking for Professional Housekeeping &amp; Facility Upkeep?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We provide scheduled daily housekeeping, periodical deep sanitation, and trained cleaning staff for commercial buildings.
+                We provide scheduled daily housekeeping, periodical deep sanitation  trained cleaning staff for commercial buildings.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -381,15 +359,14 @@ export default function ServicesPage() {
       <section className="py-20 bg-[#F5F6F7] border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="gold-accent mx-auto mb-4" />
             <h2
-              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Civil Construction &amp; Infrastructure Contracting
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Execution of civil construction works, reinforcement framing, building repair, and elevated infrastructure maintenance under structured project management.
+              Execution of civil construction works, reinforcement framing, building repair  elevated infrastructure maintenance under structured project management.
             </p>
           </div>
 
@@ -434,7 +411,7 @@ export default function ServicesPage() {
                 Plan a Civil Construction or Infrastructure Contract?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We partner with commercial clients, institutions, and project developers for dependable civil execution and site delivery.
+                We partner with commercial clients, institutions  project developers for dependable civil execution and site delivery.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -448,15 +425,14 @@ export default function ServicesPage() {
       <section className="py-20 bg-white border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="gold-accent mx-auto mb-4" />
             <h2
-              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Electrical Installation &amp; Contract Works
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Industrial switchboard wiring, power distribution panel setup, circuit testing, and commercial electrical maintenance by certified technicians.
+              Industrial switchboard wiring, power distribution panel setup, circuit testing  commercial electrical maintenance by certified technicians.
             </p>
           </div>
 
@@ -501,7 +477,7 @@ export default function ServicesPage() {
                 Require Commercial Electrical Installation or Maintenance?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We handle building wiring, electrical panel installations, routine load testing, and facility electrical contracts.
+                We handle building wiring, electrical panel installations, routine load testing  facility electrical contracts.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -515,15 +491,14 @@ export default function ServicesPage() {
       <section className="py-20 bg-[#F5F6F7] border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="gold-accent mx-auto mb-4" />
             <h2
-              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Medical &amp; Healthcare Support Services
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Institutional ambulance fleet mobilization, emergency patient transfer support, critical care equipment logistics, and medical supplies distribution.
+              Institutional ambulance fleet mobilization, emergency patient transfer support, critical care equipment logistics  medical supplies distribution.
             </p>
           </div>
 
@@ -568,7 +543,7 @@ export default function ServicesPage() {
                 Partner With Us for Healthcare Fleet &amp; Medical Logistics?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We coordinate institutional ambulance support, hospital fleet management, and medical equipment delivery to healthcare establishments.
+                We coordinate institutional ambulance support, hospital fleet management  medical equipment delivery to healthcare establishments.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -582,15 +557,14 @@ export default function ServicesPage() {
       <section className="py-20 bg-white border-t border-[#E5E7EB]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="gold-accent mx-auto mb-4" />
             <h2
-              className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight"
+              className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight"
               style={{ fontFamily: "var(--font-heading)" }}
             >
               Commercial Security Staffing &amp; Access Management
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Trained security personnel deployment, gate access control, visitor monitoring, and perimeter vigilance for commercial establishments and facilities.
+              Trained security personnel deployment, gate access control, visitor monitoring  perimeter vigilance for commercial establishments and facilities.
             </p>
           </div>
 
@@ -635,7 +609,7 @@ export default function ServicesPage() {
                 Require Professional Security Staffing for Your Premises?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We coordinate security guards, entrance gate access management, and facility vigilance subject to applicable regulatory standards.
+                We coordinate security guards, entrance gate access management  facility vigilance subject to applicable regulatory standards.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -645,15 +619,14 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Additional Activities Notice (Item 10 in Deed) */}
+      {/* Additional Activities Notice */}
       <section className="py-16 bg-[#142B45] text-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="gold-accent mx-auto mb-4" />
           <h2 className="text-2xl font-bold tracking-tight" style={{ fontFamily: "var(--font-heading)", color: "#FFFFFF" }}>
-            Other Agreed Business Activities
+            Other Custom Business Activities
           </h2>
           <p className="mt-4 text-gray-200 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
-            In accordance with the registered partnership deed, M/S Ridhimanvika Enterprises is empowered to undertake other profitable contracting, distribution, and commercial activities mutually agreed upon by its partners, subject to applicable approvals and regulatory standards.
+            M/S Ridhimanvika Enterprises undertakes additional contracting, distribution  commercial activities tailored to client needs, subject to applicable approvals and regulatory standards.
           </p>
           <div className="mt-8">
             <Button href="/contact" variant="outline" size="md">

@@ -2,8 +2,8 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { CheckCircle } from "lucide-react";
 
 const highlights = [
-  "Partnership firm with multi-sector capabilities",
-  "Transportation, manpower, and facility management",
+  "Multi-sector contracting and service capabilities",
+  "Transportation, manpower  facility management",
   "Electrical and civil contracting works",
   "Medical and surgical product distribution",
 ];
@@ -16,25 +16,23 @@ export function CompanyIntro() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Text Content */}
             <div>
-              <span className="gold-accent mb-4" />
               <h2
-                className="text-3xl md:text-4xl font-bold text-navy mt-4 tracking-tight leading-tight"
+                className="text-3xl md:text-4xl font-bold text-navy tracking-tight leading-tight"
                 style={{ fontFamily: "var(--font-heading)" }}
               >
                 Building Business Relationships Through Reliable Services
               </h2>
               <p className="mt-6 text-text-dark leading-relaxed">
-                Ridhimanvika Enterprises is a registered partnership firm operating
-                across multiple service sectors, with a commitment to professional
-                service delivery, structured coordination, and building lasting
-                business relationships.
+                Ridhimanvika Enterprises operates across multiple service sectors,
+                with a commitment to professional service delivery, structured
+                coordination  building lasting business relationships.
               </p>
               <p className="mt-4 text-text-muted leading-relaxed">
                 Our activities span transportation, road carrier services, goods
                 transport, manpower supply, housekeeping, security, electrical and
-                civil contract works, and medical and surgical product distribution.
+                civil contract works  medical and surgical product distribution.
                 We work with government departments, private organisations,
-                institutions, and commercial establishments.
+                institutions  commercial establishments.
               </p>
               <ul className="mt-8 space-y-3">
                 {highlights.map((item) => (
@@ -52,7 +50,7 @@ export function CompanyIntro() {
                 <div className="space-y-6">
                   <div className="border-l-2 border-gold pl-5">
                     <p className="text-sm uppercase tracking-wider text-text-muted font-medium">
-                      Registered Firm
+                      Enterprise
                     </p>
                     <p className="text-navy font-semibold mt-1">
                       M/S Ridhimanvika Enterprises
@@ -60,18 +58,18 @@ export function CompanyIntro() {
                   </div>
                   <div className="border-l-2 border-gold pl-5">
                     <p className="text-sm uppercase tracking-wider text-text-muted font-medium">
-                      Registration
+                      Business Verticals
                     </p>
                     <p className="text-navy font-semibold mt-1">
-                      Firm No. 1744 of 2024
+                      9+ Service Categories
                     </p>
                   </div>
                   <div className="border-l-2 border-gold pl-5">
                     <p className="text-sm uppercase tracking-wider text-text-muted font-medium">
-                      Business Verticals
+                      Service Reach
                     </p>
                     <p className="text-navy font-semibold mt-1">
-                      9+ Registered Service Categories
+                      Telangana &amp; Pan-India Operations
                     </p>
                   </div>
                   <div className="border-l-2 border-gold pl-5">

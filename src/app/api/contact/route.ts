@@ -58,7 +58,7 @@ export async function POST(request: Request) {
       {
         success: true,
         referenceId,
-        message: "Your enquiry has been received successfully. Our managing partners will contact you promptly.",
+        message: "Your enquiry has been received successfully. Our team will contact you promptly.",
       },
       { status: 200 }
     );

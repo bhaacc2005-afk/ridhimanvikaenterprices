@@ -3,12 +3,12 @@ import Link from "next/link";
 import { companyInfo, getWhatsAppUrl } from "@/data/company";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { ContactForm } from "@/components/ui/ContactForm";
-import { MapPin, Phone, Mail, Building, FileText, Clock, Users, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Contact Us & Business Enquiries | M/S Ridhimanvika Enterprises",
   description:
-    "Official contact desk for M/S Ridhimanvika Enterprises. Connect directly for tenders, service contracts, manpower supply, transport, or distribution enquiries. Call +91 96768 98930 or email ridhimanvikaenterprises@gmail.com.",
+    "Official contact desk for M/S Ridhimanvika Enterprises. Connect directly for tenders, service contracts, manpower supply, transport  distribution enquiries. Call +91 96768 98930 or email ridhimanvikaenterprises@gmail.com.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/contact",
   },
@@ -22,8 +22,7 @@ export default function ContactPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#142B45] via-[#1C3A5C] to-[#252B33]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="gold-accent mb-4" />
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#B99656] mt-2 mb-3">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#B99656] mb-3">
               <Link href="/" className="hover:underline text-gray-300">Home</Link>
               <span className="text-gray-500">/</span>
               <span>Contact Us</span>
@@ -35,7 +34,7 @@ export default function ContactPage() {
               Contact &amp; Corporate Enquiries
             </h1>
             <p className="mt-4 text-base md:text-lg text-gray-200 leading-relaxed">
-              Connect directly with our partnership management to discuss tenders, corporate service requirements, or institutional contracting.
+              Connect directly with our management team to discuss tenders, corporate service requirements  institutional contracting.
             </p>
           </div>
         </div>
@@ -49,15 +48,14 @@ export default function ContactPage() {
             {/* Left Column: Direct Engagement Channels & Workflow */}
             <div className="lg:col-span-7 space-y-8">
               <div>
-                <span className="gold-accent mb-4" />
                 <h2
-                  className="text-2xl md:text-3xl font-bold text-[#142B45] mt-4 tracking-tight mb-3"
+                  className="text-2xl md:text-3xl font-bold text-[#142B45] tracking-tight mb-3"
                   style={{ fontFamily: "var(--font-heading)" }}
                 >
                   Direct Communication Channels
                 </h2>
                 <p className="text-[#6B7280] text-sm leading-relaxed">
-                  For immediate service enquiries, tender proposals, or contract discussions, please contact our managing partners directly via telephone or official email:
+                  For immediate service enquiries, tender proposals  contract discussions, please contact our management team directly via telephone or official email:
                 </p>
               </div>
 
@@ -130,7 +128,7 @@ export default function ContactPage() {
                     Submit Your Service Requirement
                   </h3>
                   <p className="text-xs text-[#6B7280] mt-1.5 leading-relaxed">
-                    Fill in your project details below. Our managing partners will review your submission and respond with transparent scope, pricing, and execution schedules.
+                    Fill in your project details below. Our team will review your submission and respond with transparent scope, pricing  execution schedules.
                   </p>
                 </div>
 
@@ -143,7 +141,7 @@ export default function ContactPage() {
                   Corporate Engagement Process
                 </h3>
                 <p className="text-xs text-[#6B7280] leading-relaxed mb-6">
-                  We operate as a registered partnership firm providing transparent, legally compliant services. Here is how we engage with new clients and organizations:
+                  We provide transparent, legally compliant services. Here is how we engage with new clients and organizations:
                 </p>
 
                 <div className="space-y-4">
@@ -152,7 +150,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">1. Direct Requirement Discussion</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Call or email us with your project scope, fleet requirements, manpower count, or facility specifications.
+                        Call or email us with your project scope, fleet requirements, manpower count  facility specifications.
                       </p>
                     </div>
                   </div>
@@ -162,7 +160,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">2. Scope Assessment &amp; Feasibility</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Managing partners evaluate resource availability, operational routes, and regulatory compliance.
+                        Our team evaluates resource availability, operational routes  regulatory compliance.
                       </p>
                     </div>
                   </div>
@@ -172,7 +170,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">3. Formal Commercial Proposal</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Issuance of transparent rates, service level terms, and partnership credentials for your procurement review.
+                        Issuance of transparent rates, service level terms  company credentials for your procurement review.
                       </p>
                     </div>
                   </div>
@@ -182,7 +180,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">4. Agreement &amp; Resource Mobilization</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Execution of formal partnership contracts and deployment of dedicated workforce, fleet, or equipment.
+                        Execution of formal service contracts and deployment of dedicated workforce, fleet  equipment.
                       </p>
                     </div>
                   </div>
@@ -190,13 +188,13 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Right Column: Official Details & Credentials */}
+            {/* Right Column: Official Details & Hours */}
             <div className="lg:col-span-5 space-y-6">
-              {/* Registered Address */}
+              {/* Business Address */}
               <div className="bg-[#F5F6F7] border border-[#E5E7EB] rounded p-7">
                 <h3 className="text-sm font-bold text-[#142B45] uppercase tracking-wider mb-4 flex items-center gap-2">
                   <MapPin size={18} className="text-[#B99656]" />
-                  Registered Business Address
+                  Business Address
                 </h3>
                 <p className="text-sm text-[#343A40] leading-relaxed">
                   <strong>M/S RIDHIMANVIKA ENTERPRISES</strong>
@@ -209,48 +207,6 @@ export default function ContactPage() {
                   <br />
                   {companyInfo.address.state}, {companyInfo.address.country}
                 </p>
-              </div>
-
-              {/* Partners & Firm Management */}
-              <div className="bg-white border border-[#E5E7EB] rounded p-7">
-                <h3 className="text-sm font-bold text-[#142B45] uppercase tracking-wider mb-4 flex items-center gap-2">
-                  <Users size={18} className="text-[#B99656]" />
-                  Firm Management
-                </h3>
-                <div className="space-y-3">
-                  {companyInfo.partners.map((partner) => (
-                    <div key={partner.name} className="p-3 bg-[#F5F6F7] rounded border border-[#E5E7EB]">
-                      <p className="text-sm font-bold text-[#142B45]">{partner.name}</p>
-                      <p className="text-xs text-[#6B7280]">Partner ({partner.share} Share)</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Statutory Credentials */}
-              <div className="bg-white border border-[#E5E7EB] rounded p-7">
-                <h3 className="text-sm font-bold text-[#142B45] uppercase tracking-wider mb-4 flex items-center gap-2">
-                  <FileText size={18} className="text-[#B99656]" />
-                  Statutory Registration
-                </h3>
-                <dl className="text-xs space-y-2.5 text-[#343A40]">
-                  <div className="flex justify-between pb-2 border-b border-[#E5E7EB]">
-                    <dt className="text-[#6B7280]">Firm Reg. Number:</dt>
-                    <dd className="font-semibold text-[#142B45]">{companyInfo.registrationNumber}</dd>
-                  </div>
-                  <div className="flex justify-between pb-2 border-b border-[#E5E7EB]">
-                    <dt className="text-[#6B7280]">Registering Authority:</dt>
-                    <dd className="font-semibold text-[#142B45]">Registrar of Firms, Ranga Reddy</dd>
-                  </div>
-                  <div className="flex justify-between pb-2 border-b border-[#E5E7EB]">
-                    <dt className="text-[#6B7280]">Entity Type:</dt>
-                    <dd className="font-semibold text-[#142B45]">Partnership Firm</dd>
-                  </div>
-                  <div className="flex justify-between">
-                    <dt className="text-[#6B7280]">Commencement Date:</dt>
-                    <dd className="font-semibold text-[#142B45]">{companyInfo.commencementDate}</dd>
-                  </div>
-                </dl>
               </div>
 
               {/* Operating Hours */}

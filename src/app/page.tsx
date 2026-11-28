@@ -4,7 +4,6 @@ import { Industries } from "@/components/home/Industries";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { WorkProcess } from "@/components/home/WorkProcess";
 import { CompanyIntro } from "@/components/home/CompanyIntro";
-import { CompanyCredentials } from "@/components/home/CompanyCredentials";
 import { ContactCTA } from "@/components/home/ContactCTA";
 
 export default function HomePage() {
@@ -28,10 +27,7 @@ export default function HomePage() {
       {/* 6. About Us / Company Profile (Placed at the end as requested) */}
       <CompanyIntro />
 
-      {/* 7. Official Company Credentials */}
-      <CompanyCredentials />
-
-      {/* 8. Final Contact Call to Action */}
+      {/* 7. Final Contact Call to Action */}
       <ContactCTA />
     </>
   );

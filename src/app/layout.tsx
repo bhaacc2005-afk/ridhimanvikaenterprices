@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: "%s | Ridhimanvika Enterprises",
   },
   description:
-    "Official website of M/S Ridhimanvika Enterprises (Firm Reg: 1744 of 2024, Telangana). Premier provider of commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, corporate housekeeping, security personnel, electrical & civil contracting, and medical distribution in Hyderabad, Telangana, and across India.",
+    "Official website of M/S Ridhimanvika Enterprises. Premier provider of commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, corporate housekeeping, security personnel, electrical & civil contracting  medical distribution in Hyderabad, Telangana  across India.",
   keywords: [
     "Ridhimanvika Enterprises",
     "M/S Ridhimanvika Enterprises",
@@ -37,9 +37,7 @@ export const metadata: Metadata = {
     "civil construction contracting Hyderabad",
     "commercial electrical contracting Telangana",
     "medical surgical supplies distribution Hyderabad",
-    "Bhookya Ganapathi",
-    "Eslavath Sumalatha",
-    "multi service contracting firm India",
+    "multi service contracting company India",
   ],
   authors: [{ name: "Ridhimanvika Enterprises", url: siteUrl }],
   creator: "M/S Ridhimanvika Enterprises",
@@ -55,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ridhimanvika Enterprises | Multi-Service Contracting & Logistics",
     description:
-      "M/S Ridhimanvika Enterprises is a registered partnership firm delivering verified transportation, manpower staffing, housekeeping, electrical & civil works, and medical distribution.",
+      "M/S Ridhimanvika Enterprises delivers verified transportation, manpower staffing, housekeeping, electrical & civil works  medical distribution.",
     url: siteUrl,
     siteName: "Ridhimanvika Enterprises",
     locale: "en_IN",
@@ -73,7 +71,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ridhimanvika Enterprises | Official Website",
     description:
-      "Registered partnership firm delivering commercial transport, manpower, facility housekeeping, civil & electrical contract works.",
+      "Multi-service contracting enterprise delivering commercial transport, manpower, facility housekeeping, civil & electrical contract works.",
     images: ["/images/transport/road-carrier-highway-container.jpg"],
   },
   robots: {

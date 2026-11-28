@@ -12,7 +12,7 @@ export function ServicesOverview() {
         <ScrollReveal>
           <SectionHeading
             title="Our Services"
-            subtitle="A comprehensive range of contracting, staffing, logistics, and distribution services for diverse organisational needs."
+            subtitle="A comprehensive range of contracting, staffing, logistics  distribution services for diverse organisational needs."
           />
         </ScrollReveal>
 
@@ -24,23 +24,21 @@ export function ServicesOverview() {
                 href={`/services#${service.slug}`}
                 className="group block bg-white border border-[#E5E7EB] rounded p-7 hover:border-[#B99656]/50 transition-all duration-300 h-full"
               >
-                <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded bg-[#142B45]/5 flex items-center justify-center shrink-0 group-hover:bg-[#142B45]/10 transition-colors">
-                    <ServiceIcon name={service.icon} size={20} className="text-[#142B45]" />
+                <div className="flex items-center gap-3 mb-2.5">
+                  <div className="w-7 h-7 rounded bg-[#142B45]/5 flex items-center justify-center shrink-0 group-hover:bg-[#142B45]/10 transition-colors">
+                    <ServiceIcon name={service.icon} size={16} className="text-[#142B45]" />
                   </div>
-                  <div className="flex-1 min-w-0">
-                    <h3 className="text-base font-semibold text-[#142B45] group-hover:text-[#1C3A5C] transition-colors">
-                      {service.title}
-                    </h3>
-                    <p className="mt-2 text-sm text-[#6B7280] leading-relaxed line-clamp-3">
-                      {service.shortDescription}
-                    </p>
-                    <span className="inline-flex items-center gap-1 mt-3 text-xs font-medium text-[#B99656] group-hover:text-[#D4B176] transition-colors">
-                      Learn More
-                      <ArrowRight size={12} className="group-hover:translate-x-0.5 transition-transform" />
-                    </span>
-                  </div>
+                  <h3 className="text-base font-semibold text-[#142B45] group-hover:text-[#1C3A5C] transition-colors leading-snug">
+                    {service.title}
+                  </h3>
                 </div>
+                <p className="text-sm text-[#6B7280] leading-relaxed line-clamp-3">
+                  {service.shortDescription}
+                </p>
+                <span className="inline-flex items-center gap-1 mt-3 text-xs font-medium text-[#B99656] group-hover:text-[#D4B176] transition-colors">
+                  Learn More
+                  <ArrowRight size={12} className="group-hover:translate-x-0.5 transition-transform" />
+                </span>
               </Link>
             </ScrollReveal>
           ))}
@@ -58,7 +56,7 @@ export function ServicesOverview() {
                   Transport, Road Carrier &amp; Cargo Freight Operations
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Fleet dispatch, verified warehouse parcel movement, and heavy intermodal container freight solutions.
+                  Fleet dispatch, verified warehouse parcel movement  heavy intermodal container freight solutions.
                 </p>
               </div>
               <Link
@@ -133,7 +131,7 @@ export function ServicesOverview() {
                   Industrial, Technical &amp; Construction Manpower Supply
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Skilled factory operators, daily wage construction crews, and on-site engineering supervisors across commercial projects.
+                  Skilled factory operators, daily wage construction crews  on-site engineering supervisors across commercial projects.
                 </p>
               </div>
               <Link
@@ -199,7 +197,7 @@ export function ServicesOverview() {
                   Commercial Housekeeping &amp; Facility Upkeep
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Corporate office cleaning, heavy sanitization, and specialized housekeeping personnel deployment across commercial premises.
+                  Corporate office cleaning, heavy sanitization  specialized housekeeping personnel deployment across commercial premises.
                 </p>
               </div>
               <Link
@@ -265,7 +263,7 @@ export function ServicesOverview() {
                   Civil Construction, Structural Framing &amp; Infrastructure Upkeep
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Reinforcement steel framing, concrete building construction, and elevated bridge &amp; public infrastructure contracting.
+                  Reinforcement steel framing, concrete building construction  elevated bridge &amp; public infrastructure contracting.
                 </p>
               </div>
               <Link
@@ -318,7 +316,7 @@ export function ServicesOverview() {
                   Industrial Switchboards, Distribution Panels &amp; Wiring
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Power distribution boards, routine breaker testing, load maintenance, and commercial electrical contract works.
+                  Power distribution boards, routine breaker testing, load maintenance  commercial electrical contract works.
                 </p>
               </div>
               <Link
@@ -384,7 +382,7 @@ export function ServicesOverview() {
                   Institutional Medical Services, Ambulance Fleet &amp; Logistics
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Ambulance fleet mobilization, critical care equipment logistics, emergency patient transfers, and medical supplies support.
+                  Ambulance fleet mobilization, critical care equipment logistics, emergency patient transfers  medical supplies support.
                 </p>
               </div>
               <Link
@@ -450,7 +448,7 @@ export function ServicesOverview() {
                   Commercial Security Personnel &amp; Access Control
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Uniformed gate security guards, visitor access management, facility perimeter patrol, and premises vigilance.
+                  Uniformed gate security guards, visitor access management, facility perimeter patrol  premises vigilance.
                 </p>
               </div>
               <Link

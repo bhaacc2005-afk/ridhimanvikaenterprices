@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { companyInfo } from "@/data/company";
 
 export const metadata: Metadata = {
   title: "Terms and Conditions | M/S Ridhimanvika Enterprises",
@@ -41,7 +40,7 @@ export default function TermsAndConditionsPage() {
               1. General Information
             </h2>
             <p>
-              This website is operated by <strong>M/S Ridhimanvika Enterprises</strong>, a partnership firm registered under the Indian Partnership Act, 1932 (Firm Reg No. 1744 of 2024, Registrar of Firms, Ranga Reddy, Telangana). By accessing or using this website, you agree to comply with and be bound by the following terms.
+              This website is operated by <strong>M/S Ridhimanvika Enterprises</strong>, located at Bandlaguda, Rajendranagar, Ranga Reddy, Telangana. By accessing or using this website, you agree to comply with and be bound by the following terms.
             </p>
           </div>
 
@@ -50,7 +49,7 @@ export default function TermsAndConditionsPage() {
               2. Informational Purpose &amp; No Binding Offer
             </h2>
             <p>
-              The materials and service descriptions presented on this website are for informational and business introduction purposes only. No content on this website constitutes a formal binding quotation, legal tender submission, or contractual warranty. Formal commercial engagements are governed strictly by signed work orders, bilateral contracts, or approved tender agreements.
+              The materials and service descriptions presented on this website are for informational and business introduction purposes only. No content on this website constitutes a formal binding quotation, legal tender submission  contractual warranty. Formal commercial engagements are governed strictly by signed work orders, bilateral contracts  approved tender agreements.
             </p>
           </div>
 
@@ -59,7 +58,7 @@ export default function TermsAndConditionsPage() {
               3. Service Availability &amp; Regulatory Licences
             </h2>
             <p>
-              Specific services, including but not limited to manpower deployment and security personnel provisioning, are offered subject to actual candidate availability, operational feasibility, and adherence to applicable statutory licences, approvals, and regulatory requirements.
+              Specific services, including but not limited to manpower deployment and security personnel provisioning, are offered subject to actual candidate availability, operational feasibility  adherence to applicable statutory licences, approvals  regulatory requirements.
             </p>
           </div>
 
@@ -68,7 +67,7 @@ export default function TermsAndConditionsPage() {
               4. Intellectual Property
             </h2>
             <p>
-              The corporate name &quot;M/S Ridhimanvika Enterprises&quot;, logo, textual content, layouts, and compilation are the proprietary property of the firm. Unauthorised copying, reproduction, or redistribution without prior written consent is prohibited.
+              The corporate name &quot;M/S Ridhimanvika Enterprises&quot;, logo, textual content, layouts  compilation are the proprietary property of M/S Ridhimanvika Enterprises. Unauthorised copying, reproduction  redistribution without prior written consent is prohibited.
             </p>
           </div>
 
@@ -77,7 +76,7 @@ export default function TermsAndConditionsPage() {
               5. Limitation of Liability
             </h2>
             <p>
-              While reasonable efforts are made to ensure accuracy, the firm assumes no liability for technical discrepancies, temporary website downtime, or errors in preliminary web communications.
+              While reasonable efforts are made to ensure accuracy, M/S Ridhimanvika Enterprises assumes no liability for technical discrepancies, temporary website downtime  errors in preliminary web communications.
             </p>
           </div>
 

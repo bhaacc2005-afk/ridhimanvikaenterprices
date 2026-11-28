@@ -17,8 +17,8 @@ export const companyInfo = {
     { name: "Bhookya Ganapathi", share: "50%" },
     { name: "Eslavath Sumalatha", share: "50%" },
   ],
-  phone: process.env.NEXT_PUBLIC_COMPANY_PHONE || "+91 94918 35555",
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "+91 94918 35555",
+  phone: process.env.NEXT_PUBLIC_COMPANY_PHONE || "+91 96768 98930",
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "+91 96768 98930",
   email: process.env.NEXT_PUBLIC_COMPANY_EMAIL || "ridhimanvikaenterprises@gmail.com",
 };
 

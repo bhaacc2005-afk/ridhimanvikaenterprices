@@ -39,15 +39,15 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Quick Jump Navigation */}
-      <nav className="bg-[#F5F6F7] border-b border-[#E5E7EB] sticky top-16 z-30 hidden md:block">
+      {/* Quick Jump Navigation (Responsive Scroll on Mobile & Laptop) */}
+      <nav className="bg-[#F5F6F7] border-b border-[#E5E7EB] sticky top-16 z-30 shadow-xs backdrop-blur-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ul className="flex items-center gap-6 overflow-x-auto py-3 text-xs font-medium text-[#6B7280]">
+          <ul className="flex items-center gap-2 sm:gap-6 overflow-x-auto py-2.5 sm:py-3 text-xs font-semibold text-[#6B7280]">
             {services.map((svc) => (
               <li key={svc.slug} className="shrink-0">
                 <a
                   href={`#${svc.slug}`}
-                  className="hover:text-[#142B45] hover:underline transition-colors py-1 block"
+                  className="hover:text-[#142B45] hover:bg-[#142B45]/5 px-2.5 py-1 rounded transition-colors block text-xs"
                 >
                   {svc.title}
                 </a>
@@ -65,10 +65,10 @@ export default function ServicesPage() {
             <section
               key={service.slug}
               id={service.slug}
-              className={`py-16 md:py-24 scroll-mt-28 ${isEven ? "bg-white" : "bg-[#F5F6F7]"}`}
+              className={`py-12 sm:py-16 md:py-20 lg:py-24 scroll-mt-28 ${isEven ? "bg-white" : "bg-[#F5F6F7]"}`}
             >
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-start">
                   {/* Left Column: Heading, description, highlights, CTA */}
                   <div className="lg:col-span-7">
                     <div className="flex items-center gap-3 mb-4">

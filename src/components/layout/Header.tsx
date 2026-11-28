@@ -48,20 +48,20 @@ export function Header() {
           {/* Wordmark */}
           <Link
             href="/"
-            className="text-navy font-bold tracking-[0.15em] text-sm md:text-base uppercase whitespace-nowrap"
+            className="text-navy font-bold tracking-[0.12em] sm:tracking-[0.15em] text-xs sm:text-sm md:text-base uppercase whitespace-nowrap"
             style={{ fontFamily: "var(--font-heading)" }}
           >
             Ridhimanvika Enterprises
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8" aria-label="Main navigation">
+          <nav className="hidden md:flex items-center gap-4 lg:gap-8" aria-label="Main navigation">
             {navigationLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-sm font-medium transition-colors duration-200 hover:text-navy",
+                  "text-sm font-semibold transition-colors duration-200 hover:text-navy",
                   pathname === link.href ? "text-navy" : "text-text-muted"
                 )}
               >
@@ -70,7 +70,7 @@ export function Header() {
             ))}
             <Link
               href="/contact"
-              className="bg-navy text-white px-5 py-2 text-sm font-medium rounded hover:bg-navy-light transition-colors"
+              className="bg-navy text-white px-4 lg:px-5 py-2 text-sm font-semibold rounded hover:bg-navy-light transition-colors shadow-xs"
             >
               Contact Us
             </Link>
@@ -91,9 +91,9 @@ export function Header() {
 
       {/* Mobile Navigation */}
       {mobileOpen && (
-        <div className="fixed inset-0 top-16 z-40 bg-white md:hidden">
+        <div className="fixed inset-0 top-16 z-40 bg-white md:hidden overflow-y-auto">
           <nav
-            className="flex flex-col px-6 py-8 gap-1"
+            className="flex flex-col px-6 py-6 gap-1"
             aria-label="Mobile navigation"
           >
             {navigationLinks.map((link) => (
@@ -101,16 +101,17 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "py-3 text-base font-medium border-b border-border transition-colors",
+                  "py-3.5 text-base font-semibold border-b border-border transition-colors flex items-center justify-between",
                   pathname === link.href ? "text-navy" : "text-text-dark hover:text-navy"
                 )}
               >
-                {link.label}
+                <span>{link.label}</span>
+                <span className="text-gray-400 text-sm">&rarr;</span>
               </Link>
             ))}
             <Link
               href="/contact"
-              className="mt-6 bg-navy text-white px-6 py-3 text-center font-medium rounded hover:bg-navy-light transition-colors"
+              className="mt-6 bg-navy text-white px-6 py-3.5 text-center font-bold rounded-lg hover:bg-navy-light transition-colors shadow-sm"
             >
               Contact Us
             </Link>

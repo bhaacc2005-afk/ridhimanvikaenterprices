@@ -8,7 +8,10 @@ import { Button } from "@/components/ui/Button";
 export const metadata: Metadata = {
   title: "Industries We Serve | M/S Ridhimanvika Enterprises",
   description:
-    "Explore the target sectors and client organizations served by M/S Ridhimanvika Enterprises across Telangana and beyond.",
+    "Explore the target sectors and client organizations served by M/S Ridhimanvika Enterprises across Telangana, including government departments, corporate facilities, logistics hubs, and hospitals.",
+  alternates: {
+    canonical: "https://www.ridhimanvikaenterprises.com/industries",
+  },
 };
 
 const industryDetails = [

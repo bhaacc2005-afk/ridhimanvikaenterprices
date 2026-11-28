@@ -8,7 +8,10 @@ import { MapPin, Phone, Mail, Building, FileText, Clock, Users, ArrowUpRight, Ch
 export const metadata: Metadata = {
   title: "Contact Us & Business Enquiries | M/S Ridhimanvika Enterprises",
   description:
-    "Get in touch with M/S Ridhimanvika Enterprises for tenders, service contracts, manpower supply, transport, or distribution enquiries.",
+    "Official contact desk for M/S Ridhimanvika Enterprises. Connect directly for tenders, service contracts, manpower supply, transport, or distribution enquiries. Call +91 96768 98930 or email ridhimanvikaenterprises@gmail.com.",
+  alternates: {
+    canonical: "https://www.ridhimanvikaenterprises.com/contact",
+  },
 };
 
 export default function ContactPage() {

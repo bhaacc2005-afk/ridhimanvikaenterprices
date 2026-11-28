@@ -21,9 +21,12 @@ export function Hero() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 lg:py-40">
         <div className="max-w-3xl">
-          <span className="gold-accent mb-6" />
+          <span className="gold-accent mb-4" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-white/10 border border-white/15 text-[#B99656] text-xs font-bold uppercase tracking-[0.18em] mb-4">
+            M/S Ridhimanvika Enterprises
+          </div>
           <h1
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-bold text-white leading-tight tracking-tight mt-6"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-bold text-white leading-tight tracking-tight mt-2"
             style={{ fontFamily: "var(--font-heading)", color: "#FFFFFF" }}
           >
             Reliable Services.
@@ -33,8 +36,7 @@ export function Hero() {
             Lasting Partnerships.
           </h1>
           <p className="mt-6 text-base md:text-lg text-gray-200 leading-relaxed max-w-2xl">
-            Delivering integrated transportation, manpower, facility management,
-            contracting and distribution solutions for businesses and institutions.
+            M/S Ridhimanvika Enterprises delivers integrated commercial transportation, road carrier solutions, manpower staffing, corporate housekeeping, security, electrical &amp; civil works across Telangana and India.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4">
             <Button href="/contact" variant="gold" size="lg">

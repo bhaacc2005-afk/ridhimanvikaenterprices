@@ -7,9 +7,12 @@ import { Button } from "@/components/ui/Button";
 import { ShieldCheck, Target, Eye, Users, FileCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Us | M/S Ridhimanvika Enterprises",
+  title: "About Us & Corporate Profile | M/S Ridhimanvika Enterprises",
   description:
-    "Learn about M/S Ridhimanvika Enterprises, a registered partnership firm in Telangana offering multi-service contracting and business solutions across sectors.",
+    "Learn about M/S Ridhimanvika Enterprises (Firm Reg: 1744 of 2024, Telangana), a registered partnership firm in Bandlaguda, Rajendranagar, Hyderabad delivering multi-service contracting and business solutions.",
+  alternates: {
+    canonical: "https://www.ridhimanvikaenterprises.com/about",
+  },
 };
 
 export default function AboutPage() {

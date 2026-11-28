@@ -8,7 +8,7 @@ import { MapPin, Phone, Mail, Clock, ArrowUpRight, CheckCircle2 } from "lucide-r
 export const metadata: Metadata = {
   title: "Contact Us & Business Enquiries | M/S Ridhimanvika Enterprises",
   description:
-    "Official contact desk for M/S Ridhimanvika Enterprises. Connect directly for tenders, service contracts, manpower supply, transport  distribution enquiries. Call +91 96768 98930 or email ridhimanvikaenterprises@gmail.com.",
+    "Official contact desk for M/S Ridhimanvika Enterprises. Connect directly for tenders, service contracts, manpower supply, transport or distribution enquiries. Call +91 96768 98930 or email ridhimanvikaenterprises@gmail.com.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/contact",
   },
@@ -34,7 +34,7 @@ export default function ContactPage() {
               Contact &amp; Corporate Enquiries
             </h1>
             <p className="mt-4 text-base md:text-lg text-gray-200 leading-relaxed">
-              Connect directly with our management team to discuss tenders, corporate service requirements  institutional contracting.
+              Connect directly with our management team to discuss tenders, corporate service requirements or institutional contracting.
             </p>
           </div>
         </div>
@@ -55,7 +55,7 @@ export default function ContactPage() {
                   Direct Communication Channels
                 </h2>
                 <p className="text-[#6B7280] text-sm leading-relaxed">
-                  For immediate service enquiries, tender proposals  contract discussions, please contact our management team directly via telephone or official email:
+                  For immediate service enquiries, tender proposals or contract discussions, please contact our management team directly via telephone or official email:
                 </p>
               </div>
 
@@ -63,7 +63,7 @@ export default function ContactPage() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <a
                   href={`tel:${companyInfo.phone}`}
-                  className="p-5 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] transition-all group flex flex-col justify-between"
+                  className="p-5 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] hover:scale-[1.02] hover:shadow-sm active:scale-[0.99] transition-all duration-200 cursor-pointer group flex flex-col justify-between"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div className="w-10 h-10 rounded bg-[#142B45]/5 flex items-center justify-center text-[#142B45] group-hover:bg-[#142B45] group-hover:text-white transition-colors">
@@ -82,7 +82,7 @@ export default function ContactPage() {
                   href={getWhatsAppUrl(companyInfo.whatsapp)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-5 bg-[#25D366]/5 border border-[#25D366]/30 rounded hover:border-[#25D366] transition-all group flex flex-col justify-between"
+                  className="p-5 bg-[#25D366]/5 border border-[#25D366]/30 rounded hover:border-[#25D366] hover:scale-[1.02] hover:shadow-sm active:scale-[0.99] transition-all duration-200 cursor-pointer group flex flex-col justify-between"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div className="w-10 h-10 rounded bg-[#25D366] flex items-center justify-center text-white group-hover:bg-[#20ba5a] transition-colors shadow-xs">
@@ -99,7 +99,7 @@ export default function ContactPage() {
 
                 <a
                   href={`mailto:${companyInfo.email}?subject=Service%20Requirement%20Enquiry`}
-                  className="p-5 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] transition-all group flex flex-col justify-between"
+                  className="p-5 bg-[#F5F6F7] border border-[#E5E7EB] rounded hover:border-[#142B45] hover:scale-[1.02] hover:shadow-sm active:scale-[0.99] transition-all duration-200 cursor-pointer group flex flex-col justify-between"
                 >
                   <div className="flex items-center justify-between mb-3">
                     <div className="w-10 h-10 rounded bg-[#142B45]/5 flex items-center justify-center text-[#142B45] group-hover:bg-[#142B45] group-hover:text-white transition-colors">
@@ -128,7 +128,7 @@ export default function ContactPage() {
                     Submit Your Service Requirement
                   </h3>
                   <p className="text-xs text-[#6B7280] mt-1.5 leading-relaxed">
-                    Fill in your project details below. Our team will review your submission and respond with transparent scope, pricing  execution schedules.
+                    Fill in your project details below. Our team will review your submission and respond with transparent scope, pricing and execution schedules.
                   </p>
                 </div>
 
@@ -150,7 +150,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">1. Direct Requirement Discussion</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Call or email us with your project scope, fleet requirements, manpower count  facility specifications.
+                        Call or email us with your project scope, fleet requirements, manpower count or facility specifications.
                       </p>
                     </div>
                   </div>
@@ -160,7 +160,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">2. Scope Assessment &amp; Feasibility</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Our team evaluates resource availability, operational routes  regulatory compliance.
+                        Our team evaluates resource availability, operational routes and regulatory compliance.
                       </p>
                     </div>
                   </div>
@@ -170,7 +170,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">3. Formal Commercial Proposal</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Issuance of transparent rates, service level terms  company credentials for your procurement review.
+                        Issuance of transparent rates, service level terms and company credentials for your procurement review.
                       </p>
                     </div>
                   </div>
@@ -180,7 +180,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-xs font-bold text-[#142B45]">4. Agreement &amp; Resource Mobilization</h4>
                       <p className="text-xs text-[#6B7280] mt-0.5">
-                        Execution of formal service contracts and deployment of dedicated workforce, fleet  equipment.
+                        Execution of formal service contracts and deployment of dedicated workforce, fleet or equipment.
                       </p>
                     </div>
                   </div>

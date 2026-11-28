@@ -44,10 +44,10 @@ export function Button({
   className,
 }: ButtonProps) {
   const classes = cn(
-    "inline-flex items-center justify-center font-medium rounded transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#142B45]",
+    "inline-flex items-center justify-center font-medium rounded cursor-pointer transition-all duration-200 hover:scale-[1.03] hover:shadow-md active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#142B45]",
     variantStyles[variant],
     sizeStyles[size],
-    disabled && "opacity-50 cursor-not-allowed",
+    disabled && "opacity-50 cursor-not-allowed hover:scale-100 hover:shadow-none",
     className
   );
 

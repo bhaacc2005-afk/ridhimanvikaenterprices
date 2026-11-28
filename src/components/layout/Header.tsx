@@ -61,7 +61,7 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-sm font-semibold transition-colors duration-200 hover:text-navy",
+                  "text-sm font-semibold transition-all duration-200 hover:text-navy hover:underline underline-offset-4",
                   pathname === link.href ? "text-navy" : "text-text-muted"
                 )}
               >
@@ -70,7 +70,7 @@ export function Header() {
             ))}
             <Link
               href="/contact"
-              className="bg-navy text-white px-4 lg:px-5 py-2 text-sm font-semibold rounded hover:bg-navy-light transition-colors shadow-xs"
+              className="bg-navy text-white px-4 lg:px-5 py-2 text-sm font-semibold rounded hover:bg-navy-light hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 shadow-xs cursor-pointer"
             >
               Contact Us
             </Link>
@@ -111,7 +111,7 @@ export function Header() {
             ))}
             <Link
               href="/contact"
-              className="mt-6 bg-navy text-white px-6 py-3.5 text-center font-bold rounded-lg hover:bg-navy-light transition-colors shadow-sm"
+              className="mt-6 bg-navy text-white px-6 py-3.5 text-center font-bold rounded-lg hover:bg-navy-light hover:scale-[1.02] active:scale-[0.98] transition-all duration-200 shadow-sm cursor-pointer"
             >
               Contact Us
             </Link>

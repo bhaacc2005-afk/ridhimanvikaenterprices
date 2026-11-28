@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: "%s | Ridhimanvika Enterprises",
   },
   description:
-    "Official website of M/S Ridhimanvika Enterprises. Premier provider of commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, corporate housekeeping, security personnel, electrical & civil contracting  medical distribution in Hyderabad, Telangana  across India.",
+    "Official website of M/S Ridhimanvika Enterprises. Premier provider of commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, corporate housekeeping, security personnel, electrical & civil contracting and medical distribution in Hyderabad, Telangana and across India.",
   keywords: [
     "Ridhimanvika Enterprises",
     "M/S Ridhimanvika Enterprises",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Ridhimanvika Enterprises | Multi-Service Contracting & Logistics",
     description:
-      "M/S Ridhimanvika Enterprises delivers verified transportation, manpower staffing, housekeeping, electrical & civil works  medical distribution.",
+      "M/S Ridhimanvika Enterprises delivers verified transportation, manpower staffing, housekeeping, electrical & civil works and medical distribution.",
     url: siteUrl,
     siteName: "Ridhimanvika Enterprises",
     locale: "en_IN",

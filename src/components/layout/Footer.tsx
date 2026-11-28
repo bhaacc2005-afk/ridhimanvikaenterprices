@@ -22,7 +22,7 @@ export function Footer() {
             </h3>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
               Providing multi-service contracting and business solutions across
-              transportation, manpower, facility management  more.
+              transportation, manpower, facility management and more.
             </p>
             <div className="flex items-start gap-2 text-gray-400 text-sm">
               <MapPin size={16} className="mt-0.5 shrink-0 text-gold" />

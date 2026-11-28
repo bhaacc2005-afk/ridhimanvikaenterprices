@@ -31,19 +31,19 @@ export const businessApproachSteps = [
     number: "01",
     title: "Understand Requirements",
     description:
-      "We begin by carefully understanding your specific needs, operational context  expected outcomes to ensure clarity from the outset.",
+      "We begin by carefully understanding your specific needs, operational context and expected outcomes to ensure clarity from the outset.",
   },
   {
     number: "02",
     title: "Plan the Service",
     description:
-      "Based on the requirements, we develop a structured plan covering resource allocation, timelines  coordination strategy.",
+      "Based on the requirements, we develop a structured plan covering resource allocation, timelines and coordination strategy.",
   },
   {
     number: "03",
     title: "Coordinate Execution",
     description:
-      "Our team coordinates the delivery of services with attention to quality, timelines  professional standards.",
+      "Our team coordinates the delivery of services with attention to quality, timelines and professional standards.",
   },
   {
     number: "04",
@@ -62,17 +62,17 @@ export const whyChooseUs = [
   {
     title: "Broad Service Range",
     description:
-      "Our core activities span contracting, staffing, facility management, logistics  distribution across multiple sectors.",
+      "Our core activities span contracting, staffing, facility management, logistics and distribution across multiple sectors.",
   },
   {
     title: "Flexible Engagement",
     description:
-      "We offer adaptable engagement models to match the specific requirements, scale  timelines of each project or contract.",
+      "We offer adaptable engagement models to match the specific requirements, scale and timelines of each project or contract.",
   },
   {
     title: "Professional Coordination",
     description:
-      "Every engagement is managed with structured coordination, clear accountability  consistent follow-through.",
+      "Every engagement is managed with structured coordination, clear accountability and consistent follow-through.",
   },
   {
     title: "Responsible Delivery",

@@ -12,7 +12,7 @@ export function ServicesOverview() {
         <ScrollReveal>
           <SectionHeading
             title="Our Services"
-            subtitle="A comprehensive range of contracting, staffing, logistics  distribution services for diverse organisational needs."
+            subtitle="A comprehensive range of contracting, staffing, logistics and distribution services for diverse organisational needs."
           />
         </ScrollReveal>
 
@@ -56,7 +56,7 @@ export function ServicesOverview() {
                   Transport, Road Carrier &amp; Cargo Freight Operations
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Fleet dispatch, verified warehouse parcel movement  heavy intermodal container freight solutions.
+                  Fleet dispatch, verified warehouse parcel movement and heavy intermodal container freight solutions.
                 </p>
               </div>
               <Link
@@ -131,7 +131,7 @@ export function ServicesOverview() {
                   Industrial, Technical &amp; Construction Manpower Supply
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Skilled factory operators, daily wage construction crews  on-site engineering supervisors across commercial projects.
+                  Skilled factory operators, daily wage construction crews and on-site engineering supervisors across commercial projects.
                 </p>
               </div>
               <Link
@@ -197,7 +197,7 @@ export function ServicesOverview() {
                   Commercial Housekeeping &amp; Facility Upkeep
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Corporate office cleaning, heavy sanitization  specialized housekeeping personnel deployment across commercial premises.
+                  Corporate office cleaning, heavy sanitization and specialized housekeeping personnel deployment across commercial premises.
                 </p>
               </div>
               <Link
@@ -263,7 +263,7 @@ export function ServicesOverview() {
                   Civil Construction, Structural Framing &amp; Infrastructure Upkeep
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Reinforcement steel framing, concrete building construction  elevated bridge &amp; public infrastructure contracting.
+                  Reinforcement steel framing, concrete building construction and elevated bridge &amp; public infrastructure contracting.
                 </p>
               </div>
               <Link
@@ -316,7 +316,7 @@ export function ServicesOverview() {
                   Industrial Switchboards, Distribution Panels &amp; Wiring
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Power distribution boards, routine breaker testing, load maintenance  commercial electrical contract works.
+                  Power distribution boards, routine breaker testing, load maintenance and commercial electrical contract works.
                 </p>
               </div>
               <Link
@@ -382,7 +382,7 @@ export function ServicesOverview() {
                   Institutional Medical Services, Ambulance Fleet &amp; Logistics
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Ambulance fleet mobilization, critical care equipment logistics, emergency patient transfers  medical supplies support.
+                  Ambulance fleet mobilization, critical care equipment logistics, emergency patient transfers and medical supplies support.
                 </p>
               </div>
               <Link
@@ -448,7 +448,7 @@ export function ServicesOverview() {
                   Commercial Security Personnel &amp; Access Control
                 </h3>
                 <p className="text-xs text-[#6B7280] mt-1">
-                  Uniformed gate security guards, visitor access management, facility perimeter patrol  premises vigilance.
+                  Uniformed gate security guards, visitor access management, facility perimeter patrol and premises vigilance.
                 </p>
               </div>
               <Link

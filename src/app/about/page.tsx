@@ -35,7 +35,7 @@ export default function AboutPage() {
               Corporate Overview &amp; Background
             </h1>
             <p className="mt-4 text-base md:text-lg text-gray-300 leading-relaxed">
-              Committed to responsible execution, dependable multi-sector coordination  long-term organizational partnerships.
+              Committed to responsible execution, dependable multi-sector coordination and long-term organizational partnerships.
             </p>
           </div>
         </div>
@@ -57,10 +57,10 @@ export default function AboutPage() {
                   <strong>M/S Ridhimanvika Enterprises</strong> is a multi-sector contracting and service organization operating in Ranga Reddy District, Telangana.
                 </p>
                 <p className="text-text-muted">
-                  Established to meet the multi-disciplinary operational and contracting needs of institutions, private enterprises, commercial premises  governmental entities.
+                  Established to meet the multi-disciplinary operational and contracting needs of institutions, private enterprises, commercial premises and governmental entities.
                 </p>
                 <p className="text-text-muted">
-                  Unlike single-focus agencies, Ridhimanvika Enterprises coordinates diverse essential business verticals under one transparent corporate banner—ranging from transportation and manpower supply to specialized civil and electrical works, institutional housekeeping, security staffing  medical product distribution.
+                  Unlike single-focus agencies, Ridhimanvika Enterprises coordinates diverse essential business verticals under one transparent corporate banner—ranging from transportation and manpower supply to specialized civil and electrical works, institutional housekeeping, security staffing and medical product distribution.
                 </p>
               </div>
 
@@ -70,12 +70,12 @@ export default function AboutPage() {
                   Need Discussion?
                 </h3>
                 <p className="text-sm text-text-muted mb-4">
-                  Connect directly with our team to discuss your requirements, project scope  service enquiries.
+                  Connect directly with our team to discuss your requirements, project scope or service enquiries.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <a
                     href={`tel:${companyInfo.phone}`}
-                    className="bg-light-grey border border-border p-5 rounded hover:border-navy/40 transition-colors block"
+                    className="bg-light-grey border border-border p-5 rounded hover:border-navy/40 hover:scale-[1.02] hover:shadow-sm active:scale-[0.99] transition-all duration-200 cursor-pointer block"
                   >
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded bg-navy/10 flex items-center justify-center text-navy shrink-0">
@@ -89,7 +89,7 @@ export default function AboutPage() {
                   </a>
                   <Link
                     href="/contact"
-                    className="bg-light-grey border border-border p-5 rounded hover:border-navy/40 transition-colors block"
+                    className="bg-light-grey border border-border p-5 rounded hover:border-navy/40 hover:scale-[1.02] hover:shadow-sm active:scale-[0.99] transition-all duration-200 cursor-pointer block"
                   >
                     <div className="flex items-center gap-3">
                       <div className="w-10 h-10 rounded bg-navy/10 flex items-center justify-center text-navy shrink-0">
@@ -150,7 +150,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg font-bold text-navy mb-3">Statutory &amp; Quality Compliance</h3>
               <p className="text-text-muted text-sm leading-relaxed">
-                We operate strictly within verified regulatory frameworks, prioritizing legitimate permits, appropriate staffing licenses  statutory adherence across all contracts.
+                We operate strictly within verified regulatory frameworks, prioritizing legitimate permits, appropriate staffing licenses and statutory adherence across all contracts.
               </p>
             </div>
             <div className="bg-white border border-border rounded p-8">
@@ -159,7 +159,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg font-bold text-navy mb-3">Professional Coordination</h3>
               <p className="text-text-muted text-sm leading-relaxed">
-                Whether supplying logistics trucks, mobilizing workforce contingents  executing electrical installations, we assign dedicated operational points of contact.
+                Whether supplying logistics trucks, mobilizing workforce contingents or executing electrical installations, we assign dedicated operational points of contact.
               </p>
             </div>
             <div className="bg-white border border-border rounded p-8">
@@ -168,7 +168,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-lg font-bold text-navy mb-3">Direct Accountability</h3>
               <p className="text-text-muted text-sm leading-relaxed">
-                Clients interface directly with our management team, ensuring swift decisions, transparent billing  reliable escalation resolutions.
+                Clients interface directly with our management team, ensuring swift decisions, transparent billing and reliable escalation resolutions.
               </p>
             </div>
           </div>

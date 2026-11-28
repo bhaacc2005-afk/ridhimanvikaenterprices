@@ -3,7 +3,7 @@ import { CheckCircle } from "lucide-react";
 
 const highlights = [
   "Multi-sector contracting and service capabilities",
-  "Transportation, manpower  facility management",
+  "Transportation, manpower and facility management",
   "Electrical and civil contracting works",
   "Medical and surgical product distribution",
 ];
@@ -25,14 +25,14 @@ export function CompanyIntro() {
               <p className="mt-6 text-text-dark leading-relaxed">
                 Ridhimanvika Enterprises operates across multiple service sectors,
                 with a commitment to professional service delivery, structured
-                coordination  building lasting business relationships.
+                coordination and building lasting business relationships.
               </p>
               <p className="mt-4 text-text-muted leading-relaxed">
                 Our activities span transportation, road carrier services, goods
                 transport, manpower supply, housekeeping, security, electrical and
-                civil contract works  medical and surgical product distribution.
+                civil contract works and medical and surgical product distribution.
                 We work with government departments, private organisations,
-                institutions  commercial establishments.
+                institutions and commercial establishments.
               </p>
               <ul className="mt-8 space-y-3">
                 {highlights.map((item) => (

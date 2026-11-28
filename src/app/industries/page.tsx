@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/Button";
 export const metadata: Metadata = {
   title: "Industries We Serve | M/S Ridhimanvika Enterprises",
   description:
-    "Explore the target sectors and client organizations served by M/S Ridhimanvika Enterprises across Telangana, including government departments, corporate facilities, logistics hubs  hospitals.",
+    "Explore the target sectors and client organizations served by M/S Ridhimanvika Enterprises across Telangana, including government departments, corporate facilities, logistics hubs and hospitals.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/industries",
   },
@@ -19,31 +19,31 @@ const industryDetails = [
     name: "Government Departments",
     icon: "Landmark",
     summary:
-      "Tender-based contracting, departmental transport arrangements, administrative manpower  civil maintenance works.",
+      "Tender-based contracting, departmental transport arrangements, administrative manpower and civil maintenance works.",
     solutions: [
       "Transport logistics and vehicular arrangements",
-      "Clerical, office support  contractual manpower",
+      "Clerical, office support and contractual manpower",
       "Institutional premises housekeeping and sanitization",
-      "Civil repair, painting  departmental electrical work",
+      "Civil repair, painting and departmental electrical work",
     ],
   },
   {
     name: "Corporate Offices & IT Hubs",
     icon: "Building2",
     summary:
-      "Integrated corporate facility management, executive transport arrangements  professional upkeep.",
+      "Integrated corporate facility management, executive transport arrangements and professional upkeep.",
     solutions: [
       "Daily and specialized corporate housekeeping",
       "Access-trained security staffing and front-desk marshals",
       "Corporate shuttle and daily employee transport coordination",
-      "Office electrical repairs, cabling  fixture maintenance",
+      "Office electrical repairs, cabling and fixture maintenance",
     ],
   },
   {
     name: "Manufacturing & Industrial Units",
     icon: "Factory",
     summary:
-      "Industrial workforce mobilization, heavy freight movement  factory infrastructure maintenance.",
+      "Industrial workforce mobilization, heavy freight movement and factory infrastructure maintenance.",
     solutions: [
       "Skilled and semi-skilled industrial labor deployment",
       "Raw material and finished cargo road carrier transport",
@@ -55,7 +55,7 @@ const industryDetails = [
     name: "Hospitals & Healthcare Institutions",
     icon: "Stethoscope",
     summary:
-      "Medical product distribution, sterile environment housekeeping  specialized hospital support staff.",
+      "Medical product distribution, sterile environment housekeeping and specialized hospital support staff.",
     solutions: [
       "Medical and surgical consumable supplies distribution",
       "Surgical instrument procurement and institutional supply",
@@ -67,19 +67,19 @@ const industryDetails = [
     name: "Educational Institutions",
     icon: "GraduationCap",
     summary:
-      "Campus facility upkeep, student transport logistics  campus surveillance security personnel.",
+      "Campus facility upkeep, student transport logistics and campus surveillance security personnel.",
     solutions: [
       "Campus-wide housekeeping and groundskeeping teams",
       "Student and faculty fleet transport coordination",
-      "Trained security guards for gates, hostels  sports grounds",
-      "Building renovation, classroom painting  electrical fixes",
+      "Trained security guards for gates, hostels and sports grounds",
+      "Building renovation, classroom painting and electrical fixes",
     ],
   },
   {
     name: "Commercial Establishments & Retail",
     icon: "Store",
     summary:
-      "Shopping complexes, commercial hubs, showrooms  warehouse facility support.",
+      "Shopping complexes, commercial hubs, showrooms and warehouse facility support.",
     solutions: [
       "Customer-facing commercial housekeeping",
       "Loss prevention and commercial security guards",
@@ -91,10 +91,10 @@ const industryDetails = [
     name: "Infrastructure & Construction Projects",
     icon: "HardHat",
     summary:
-      "On-site civil subcontracting, heavy logistics coordination  site workforce supply.",
+      "On-site civil subcontracting, heavy logistics coordination and site workforce supply.",
     solutions: [
-      "Subcontract civil works, masonry  concrete repair",
-      "Construction site electrical wiring, earthing  temporary power",
+      "Subcontract civil works, masonry and concrete repair",
+      "Construction site electrical wiring, earthing and temporary power",
       "Heavy freight logistics and materials road carrier haulage",
       "Unskilled and semi-skilled construction laborers",
     ],
@@ -121,7 +121,7 @@ export default function IndustriesPage() {
               Target Industries &amp; Sectors
             </h1>
             <p className="mt-4 text-base md:text-lg text-gray-300 leading-relaxed">
-              Designed to support organizations across government, private, industrial  institutional sectors with reliable multi-vertical services.
+              Designed to support organizations across government, private, industrial and institutional sectors with reliable multi-vertical services.
             </p>
           </div>
         </div>
@@ -189,7 +189,7 @@ export default function IndustriesPage() {
           <div className="mt-16 bg-light-grey border border-border rounded p-8 text-center max-w-3xl mx-auto">
             <h3 className="text-lg font-bold text-navy mb-2">Have a Sector-Specific Tender or Requirement?</h3>
             <p className="text-sm text-text-muted mb-6 leading-relaxed">
-              We welcome enquiries for contract participation, annual maintenance contracts (AMCs), workforce tenders  supply agreements.
+              We welcome enquiries for contract participation, annual maintenance contracts (AMCs), workforce tenders and supply agreements.
             </p>
             <Button href="/contact" variant="primary" size="md">
               Initiate Corporate Enquiry

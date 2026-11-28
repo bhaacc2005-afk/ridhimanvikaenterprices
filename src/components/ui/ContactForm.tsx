@@ -142,14 +142,14 @@ ${formData.message || "I would like to enquire about your services."}`;
             href={getWhatsAppUrl(companyInfo.whatsapp, whatsappMessage)}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-lg font-bold text-sm shadow hover:bg-[#20ba5a] transition-all"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-lg font-bold text-sm shadow hover:bg-[#20ba5a] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer"
           >
             <WhatsAppIcon size={18} className="fill-white" />
             <span>Chat on WhatsApp Directly</span>
           </a>
           <a
             href={`tel:${companyInfo.phone}`}
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-6 py-3 rounded-lg font-semibold text-sm hover:bg-[#1C3A5C] transition-all"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-6 py-3 rounded-lg font-semibold text-sm hover:bg-[#1C3A5C] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer"
           >
             <Phone size={16} />
             <span>Call {companyInfo.phone}</span>
@@ -286,7 +286,7 @@ ${formData.message || "I would like to enquire about your services."}`;
           rows={5}
           value={formData.message}
           onChange={handleChange}
-          placeholder="Please describe project location, estimated fleet/labor requirements, expected timelines  tender details..."
+          placeholder="Please describe project location, estimated fleet/labor requirements, expected timelines or tender details..."
           className="w-full px-4 py-2.5 rounded border border-[#E5E7EB] bg-white text-sm text-[#142B45] placeholder:text-[#6B7280]/60 focus:border-[#142B45] focus:ring-1 focus:ring-[#142B45] transition-colors resize-y"
         />
       </div>
@@ -302,7 +302,7 @@ ${formData.message || "I would like to enquire about your services."}`;
         <button
           type="submit"
           disabled={status === "loading"}
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-8 py-3 rounded font-bold text-sm tracking-wide hover:bg-[#1C3A5C] transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-8 py-3 rounded font-bold text-sm tracking-wide hover:bg-[#1C3A5C] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 shadow-sm"
         >
           {status === "loading" ? (
             <span>Recording Enquiry...</span>

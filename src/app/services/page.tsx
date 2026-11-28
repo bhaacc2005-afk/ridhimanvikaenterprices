@@ -10,7 +10,7 @@ import { CheckCircle2, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stetho
 export const metadata: Metadata = {
   title: "Business Activities & Services | M/S Ridhimanvika Enterprises",
   description:
-    "Comprehensive details on all 9 business activities of M/S Ridhimanvika Enterprises including transport, road carriers, GTA, manpower staffing, housekeeping, electrical, civil  medical distribution.",
+    "Comprehensive details on all 9 business activities of M/S Ridhimanvika Enterprises including transport, road carriers, GTA, manpower staffing, housekeeping, electrical, civil and medical distribution.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/services",
   },
@@ -36,7 +36,7 @@ export default function ServicesPage() {
                 Business Activities &amp; Services
               </h1>
               <p className="mt-4 text-base md:text-lg text-gray-200 leading-relaxed">
-                Every service provided is executed with professional diligence, quality controls  responsible accountability.
+                Every service provided is executed with professional diligence, quality controls and responsible accountability.
               </p>
             </div>
           </div>
@@ -145,7 +145,7 @@ export default function ServicesPage() {
 
                       <div className="mt-7 pt-5 border-t border-[#E5E7EB]/80">
                         <p className="text-xs text-[#6B7280] leading-relaxed">
-                          All contracts, rate quotes  service level agreements (SLAs) are customized based on client requirements, operating volume  compliance schedules.
+                          All contracts, rate quotes and service level agreements (SLAs) are customized based on client requirements, operating volume and compliance schedules.
                         </p>
                       </div>
                     </div>
@@ -168,7 +168,7 @@ export default function ServicesPage() {
               Transport &amp; Cargo Fleet Operations
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Comprehensive road transportation, logistics coordination, container freight handling  scheduled cargo dispatches across business and institutional routes.
+              Comprehensive road transportation, logistics coordination, container freight handling and scheduled cargo dispatches across business and institutional routes.
             </p>
           </div>
 
@@ -213,7 +213,7 @@ export default function ServicesPage() {
                 Need Dedicated Fleet or Institutional Cargo Support?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We coordinate daily business routes, factory dispatches, institutional shuttles  intermodal container freight.
+                We coordinate daily business routes, factory dispatches, institutional shuttles and intermodal container freight.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -234,7 +234,7 @@ export default function ServicesPage() {
               Workforce Deployment &amp; Staffing Operations
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Supplying skilled technicians, semi-skilled industrial workers, site construction crews  supervisory personnel subject to actual availability and regulatory standards.
+              Supplying skilled technicians, semi-skilled industrial workers, site construction crews and supervisory personnel subject to actual availability and regulatory standards.
             </p>
           </div>
 
@@ -279,7 +279,7 @@ export default function ServicesPage() {
                 Require Manpower Staffing for Your Plant, Site or Facility?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We fulfill contract-based staffing needs, shift workforce management  specialized project manpower requirements.
+                We fulfill contract-based staffing needs, shift workforce management and specialized project manpower requirements.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -300,7 +300,7 @@ export default function ServicesPage() {
               Commercial Housekeeping &amp; Facility Upkeep
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Office and commercial cleaning, facility maintenance, transit area sanitization  professional housekeeping staff deployment across institutions.
+              Office and commercial cleaning, facility maintenance, transit area sanitization and professional housekeeping staff deployment across institutions.
             </p>
           </div>
 
@@ -345,7 +345,7 @@ export default function ServicesPage() {
                 Looking for Professional Housekeeping &amp; Facility Upkeep?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We provide scheduled daily housekeeping, periodical deep sanitation  trained cleaning staff for commercial buildings.
+                We provide scheduled daily housekeeping, periodical deep sanitation and trained cleaning staff for commercial buildings.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -366,7 +366,7 @@ export default function ServicesPage() {
               Civil Construction &amp; Infrastructure Contracting
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Execution of civil construction works, reinforcement framing, building repair  elevated infrastructure maintenance under structured project management.
+              Execution of civil construction works, reinforcement framing, building repair and elevated infrastructure maintenance under structured project management.
             </p>
           </div>
 
@@ -411,7 +411,7 @@ export default function ServicesPage() {
                 Plan a Civil Construction or Infrastructure Contract?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We partner with commercial clients, institutions  project developers for dependable civil execution and site delivery.
+                We partner with commercial clients, institutions and project developers for dependable civil execution and site delivery.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -432,7 +432,7 @@ export default function ServicesPage() {
               Electrical Installation &amp; Contract Works
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Industrial switchboard wiring, power distribution panel setup, circuit testing  commercial electrical maintenance by certified technicians.
+              Industrial switchboard wiring, power distribution panel setup, circuit testing and commercial electrical maintenance by certified technicians.
             </p>
           </div>
 
@@ -477,7 +477,7 @@ export default function ServicesPage() {
                 Require Commercial Electrical Installation or Maintenance?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We handle building wiring, electrical panel installations, routine load testing  facility electrical contracts.
+                We handle building wiring, electrical panel installations, routine load testing and facility electrical contracts.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -498,7 +498,7 @@ export default function ServicesPage() {
               Medical &amp; Healthcare Support Services
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Institutional ambulance fleet mobilization, emergency patient transfer support, critical care equipment logistics  medical supplies distribution.
+              Institutional ambulance fleet mobilization, emergency patient transfer support, critical care equipment logistics and medical supplies distribution.
             </p>
           </div>
 
@@ -543,7 +543,7 @@ export default function ServicesPage() {
                 Partner With Us for Healthcare Fleet &amp; Medical Logistics?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We coordinate institutional ambulance support, hospital fleet management  medical equipment delivery to healthcare establishments.
+                We coordinate institutional ambulance support, hospital fleet management and medical equipment delivery to healthcare establishments.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -564,7 +564,7 @@ export default function ServicesPage() {
               Commercial Security Staffing &amp; Access Management
             </h2>
             <p className="mt-3 text-sm text-[#6B7280] leading-relaxed">
-              Trained security personnel deployment, gate access control, visitor monitoring  perimeter vigilance for commercial establishments and facilities.
+              Trained security personnel deployment, gate access control, visitor monitoring and perimeter vigilance for commercial establishments and facilities.
             </p>
           </div>
 
@@ -609,7 +609,7 @@ export default function ServicesPage() {
                 Require Professional Security Staffing for Your Premises?
               </h4>
               <p className="text-xs text-[#6B7280]">
-                We coordinate security guards, entrance gate access management  facility vigilance subject to applicable regulatory standards.
+                We coordinate security guards, entrance gate access management and facility vigilance subject to applicable regulatory standards.
               </p>
             </div>
             <Button href="/contact" variant="primary" size="md" className="shrink-0">
@@ -626,7 +626,7 @@ export default function ServicesPage() {
             Other Custom Business Activities
           </h2>
           <p className="mt-4 text-gray-200 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
-            M/S Ridhimanvika Enterprises undertakes additional contracting, distribution  commercial activities tailored to client needs, subject to applicable approvals and regulatory standards.
+            M/S Ridhimanvika Enterprises undertakes additional contracting, distribution and commercial activities tailored to client needs, subject to applicable approvals and regulatory standards.
           </p>
           <div className="mt-8">
             <Button href="/contact" variant="outline" size="md">

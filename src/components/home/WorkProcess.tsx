@@ -9,7 +9,7 @@ export function WorkProcess() {
         <ScrollReveal>
           <SectionHeading
             title="Our Business Approach"
-            subtitle="A structured process focused on understanding, planning, execution  communication."
+            subtitle="A structured process focused on understanding, planning, execution and communication."
           />
         </ScrollReveal>
 

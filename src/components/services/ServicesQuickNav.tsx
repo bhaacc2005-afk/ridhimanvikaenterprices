@@ -68,8 +68,8 @@ export function ServicesQuickNav({ items }: ServicesQuickNavProps) {
                   aria-current={isActive ? "location" : undefined}
                   className={
                     isActive
-                      ? "bg-[#142B45] text-white font-bold px-3 py-1.5 rounded transition-colors block text-xs shadow-xs"
-                      : "text-[#6B7280] hover:text-[#142B45] hover:bg-[#142B45]/5 px-2.5 py-1.5 rounded transition-colors block text-xs"
+                      ? "bg-[#142B45] text-white font-bold px-3 py-1.5 rounded transition-all duration-200 block text-xs shadow-xs cursor-pointer hover:scale-[1.03] active:scale-[0.98]"
+                      : "text-[#6B7280] hover:text-[#142B45] hover:bg-[#142B45]/5 hover:scale-[1.03] active:scale-[0.98] px-2.5 py-1.5 rounded transition-all duration-200 block text-xs cursor-pointer"
                   }
                 >
                   {svc.title}

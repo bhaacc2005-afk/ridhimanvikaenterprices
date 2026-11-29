@@ -144,33 +144,36 @@ export default function AboutPage() {
             subtitle="The fundamental standards guiding our service execution and customer engagements."
           />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-white border border-border rounded p-8">
-              <div className="w-12 h-12 rounded bg-navy/5 flex items-center justify-center text-navy mb-5">
-                <ShieldCheck size={24} />
+            {[
+              {
+                Icon: ShieldCheck,
+                title: "Statutory & Quality Compliance",
+                description:
+                  "We operate strictly within verified regulatory frameworks, prioritizing legitimate permits, appropriate staffing licenses and statutory adherence across all contracts.",
+              },
+              {
+                Icon: Target,
+                title: "Professional Coordination",
+                description:
+                  "Whether supplying logistics trucks, mobilizing workforce contingents or executing electrical installations, we assign dedicated operational points of contact.",
+              },
+              {
+                Icon: Eye,
+                title: "Direct Accountability",
+                description:
+                  "Clients interface directly with our management team, ensuring swift decisions, transparent billing and reliable escalation resolutions.",
+              },
+            ].map(({ Icon, title, description }) => (
+              <div key={title} className="bg-white border border-border rounded p-7">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-8 h-8 rounded bg-navy/5 flex items-center justify-center text-navy shrink-0">
+                    <Icon size={18} />
+                  </div>
+                  <h3 className="text-lg font-bold text-navy leading-snug">{title}</h3>
+                </div>
+                <p className="text-text-muted text-sm leading-relaxed">{description}</p>
               </div>
-              <h3 className="text-lg font-bold text-navy mb-3">Statutory &amp; Quality Compliance</h3>
-              <p className="text-text-muted text-sm leading-relaxed">
-                We operate strictly within verified regulatory frameworks, prioritizing legitimate permits, appropriate staffing licenses and statutory adherence across all contracts.
-              </p>
-            </div>
-            <div className="bg-white border border-border rounded p-8">
-              <div className="w-12 h-12 rounded bg-navy/5 flex items-center justify-center text-navy mb-5">
-                <Target size={24} />
-              </div>
-              <h3 className="text-lg font-bold text-navy mb-3">Professional Coordination</h3>
-              <p className="text-text-muted text-sm leading-relaxed">
-                Whether supplying logistics trucks, mobilizing workforce contingents or executing electrical installations, we assign dedicated operational points of contact.
-              </p>
-            </div>
-            <div className="bg-white border border-border rounded p-8">
-              <div className="w-12 h-12 rounded bg-navy/5 flex items-center justify-center text-navy mb-5">
-                <Eye size={24} />
-              </div>
-              <h3 className="text-lg font-bold text-navy mb-3">Direct Accountability</h3>
-              <p className="text-text-muted text-sm leading-relaxed">
-                Clients interface directly with our management team, ensuring swift decisions, transparent billing and reliable escalation resolutions.
-              </p>
-            </div>
+            ))}
           </div>
         </div>
       </section>

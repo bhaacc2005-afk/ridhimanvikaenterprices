@@ -151,10 +151,12 @@ export default function IndustriesPage() {
                 className="bg-white border border-border rounded p-7 flex flex-col justify-between hover:border-gold/50 transition-colors duration-200"
               >
                 <div>
-                  <div className="w-12 h-12 rounded bg-navy/5 flex items-center justify-center text-navy mb-5">
-                    <ServiceIcon name={ind.icon} size={24} />
+                  <div className="flex items-center gap-3 mb-3">
+                    <div className="w-8 h-8 rounded bg-navy/5 flex items-center justify-center text-navy shrink-0">
+                      <ServiceIcon name={ind.icon} size={18} />
+                    </div>
+                    <h3 className="text-lg font-bold text-navy leading-snug">{ind.name}</h3>
                   </div>
-                  <h3 className="text-lg font-bold text-navy mb-2">{ind.name}</h3>
                   <p className="text-text-muted text-sm leading-relaxed mb-6">
                     {ind.summary}
                   </p>

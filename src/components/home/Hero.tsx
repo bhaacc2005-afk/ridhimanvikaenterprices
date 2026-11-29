@@ -38,7 +38,7 @@ export function Hero() {
             M/S Ridhimanvika Enterprises delivers integrated commercial transportation, road carrier solutions, manpower staffing, corporate housekeeping, security, electrical &amp; civil works across Telangana and India.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4">
-            <Button href="/contact" variant="outline" size="lg">
+            <Button href="/contact" variant="gold" size="lg">
               Discuss Your Requirements
             </Button>
             <Button href="/services" variant="outline" size="lg">

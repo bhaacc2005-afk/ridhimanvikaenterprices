@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent, Suspense } from "react";
+import { useState, useRef, type FormEvent, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import { services } from "@/data/services";
 import { companyInfo, getWhatsAppUrl } from "@/data/company";
@@ -34,9 +34,9 @@ function formatWhatsAppEnquiry(data: FormData, refId?: string) {
     refId ? `*New Service Enquiry* (Ref: ${refId})` : "*New Service Enquiry*",
     `*Name:* ${data.fullName.trim() || "Client"}`,
     data.company.trim() ? `*Company:* ${data.company.trim()}` : null,
-    `*Service Required:* ${data.service || "Contract Services"}`,
     `*Phone:* ${data.phone.trim()}`,
-    `*Email:* ${data.email.trim()}`,
+    data.email.trim() ? `*Email:* ${data.email.trim()}` : null,
+    `*Service Required:* ${data.service || "Contract Services"}`,
     "",
     "*Requirement Details:*",
     data.message.trim() || "I would like to enquire about your services.",
@@ -48,6 +48,7 @@ function formatWhatsAppEnquiry(data: FormData, refId?: string) {
 function ContactFormInner() {
   const searchParams = useSearchParams();
   const serviceParam = searchParams.get("service");
+  const errorBannerRef = useRef<HTMLDivElement | null>(null);
 
   const [formData, setFormData] = useState<FormData>(() => ({
     ...initialFormData,
@@ -73,13 +74,14 @@ function ContactFormInner() {
   const failValidation = (msg: string) => {
     setStatus("error");
     setErrorMessage(msg);
+    requestAnimationFrame(() => {
+      errorBannerRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
   };
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     setErrorMessage("");
-
-    if (formData.honeypot) return;
 
     if (!formData.fullName.trim()) {
       failValidation("Please enter your full name.");
@@ -90,7 +92,7 @@ function ContactFormInner() {
       failValidation("Please enter a valid 10-digit mobile number.");
       return;
     }
-    if (!formData.email.trim() || !validateEmail(formData.email)) {
+    if (formData.email.trim() && !validateEmail(formData.email)) {
       failValidation("Please enter a valid email address.");
       return;
     }
@@ -107,28 +109,28 @@ function ContactFormInner() {
     const enquiryText = formatWhatsAppEnquiry(formData, refId);
     const whatsappUrl = getWhatsAppUrl(companyInfo.whatsapp, enquiryText);
 
-    // Best-effort background log to API without blocking the user-gesture WhatsApp redirect
-    fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      keepalive: true,
-      body: JSON.stringify({
-        fullName: formData.fullName,
-        company: formData.company,
-        email: formData.email,
-        phone: formData.phone,
-        service: formData.service,
-        message: formData.message,
-      }),
-    }).catch(() => {});
+    // Best-effort background log to API without blocking the WhatsApp redirect
+    if (typeof navigator !== "undefined" && navigator.sendBeacon && formData.email.trim()) {
+      const payload = new Blob(
+        [
+          JSON.stringify({
+            fullName: formData.fullName,
+            company: formData.company,
+            email: formData.email,
+            phone: formData.phone,
+            service: formData.service,
+            message: formData.message,
+          }),
+        ],
+        { type: "application/json" }
+      );
+      navigator.sendBeacon("/api/contact", payload);
+    }
 
     setReferenceId(refId);
     setStatus("success");
 
-    const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-    if (!opened) {
-      window.location.href = whatsappUrl;
-    }
+    window.location.assign(whatsappUrl);
   };
 
   const whatsappMessage = formatWhatsAppEnquiry(formData, referenceId || undefined);
@@ -252,16 +254,15 @@ function ContactFormInner() {
 
         <div>
           <label htmlFor="email" className="block text-xs font-bold text-[#142B45] uppercase tracking-wider mb-1.5">
-            Official Email Address <span className="text-red-500">*</span>
+            Email Address
           </label>
           <input
             type="email"
             id="email"
             name="email"
-            required
             value={formData.email}
             onChange={handleChange}
-            placeholder="client@organization.com"
+            placeholder="client@organization.com (optional)"
             className="w-full px-4 py-2.5 rounded border border-[#E5E7EB] bg-white text-sm text-[#142B45] placeholder:text-[#6B7280]/60 focus:border-[#142B45] focus:ring-1 focus:ring-[#142B45] transition-colors"
           />
         </div>
@@ -308,7 +309,11 @@ function ContactFormInner() {
       </div>
 
       {status === "error" && errorMessage && (
-        <div className="flex items-center gap-2 p-3 bg-red-50 border border-red-200 rounded text-red-700 text-xs font-medium">
+        <div
+          ref={errorBannerRef}
+          role="alert"
+          className="flex items-center gap-2 p-3 bg-red-50 border border-red-200 rounded text-red-700 text-xs font-medium"
+        >
           <AlertCircle size={16} className="shrink-0" />
           <span>{errorMessage}</span>
         </div>
@@ -320,7 +325,7 @@ function ContactFormInner() {
           className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-8 py-3 rounded font-bold text-sm tracking-wide hover:bg-[#1C3A5C] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer shadow-sm"
         >
           <Send size={15} />
-          <span>Send Enquiry on WhatsApp</span>
+          <span>Send Enquiry</span>
         </button>
         <span className="text-xs text-[#6B7280]">
           Redirects to WhatsApp with your enquiry ready to send

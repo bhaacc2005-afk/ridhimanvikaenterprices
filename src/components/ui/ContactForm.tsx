@@ -1,11 +1,11 @@
 "use client";
 
-import { useState, useEffect, type FormEvent, Suspense } from "react";
+import { useState, type FormEvent, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import { services } from "@/data/services";
 import { companyInfo, getWhatsAppUrl } from "@/data/company";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { CheckCircle2, AlertCircle, Phone, Send, ArrowRight } from "lucide-react";
+import { CheckCircle2, AlertCircle, Phone, Send } from "lucide-react";
 
 interface FormData {
   fullName: string;
@@ -27,97 +27,111 @@ const initialFormData: FormData = {
   honeypot: "",
 };
 
+function formatWhatsAppEnquiry(data: FormData, refId?: string) {
+  return [
+    "Hello M/S Ridhimanvika Enterprises,",
+    "",
+    refId ? `*New Service Enquiry* (Ref: ${refId})` : "*New Service Enquiry*",
+    `*Name:* ${data.fullName.trim() || "Client"}`,
+    data.company.trim() ? `*Company:* ${data.company.trim()}` : null,
+    `*Service Required:* ${data.service || "Contract Services"}`,
+    `*Phone:* ${data.phone.trim()}`,
+    `*Email:* ${data.email.trim()}`,
+    "",
+    "*Requirement Details:*",
+    data.message.trim() || "I would like to enquire about your services.",
+  ]
+    .filter((line): line is string => line !== null)
+    .join("\n");
+}
+
 function ContactFormInner() {
   const searchParams = useSearchParams();
   const serviceParam = searchParams.get("service");
 
-  const [formData, setFormData] = useState<FormData>(initialFormData);
-  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [formData, setFormData] = useState<FormData>(() => ({
+    ...initialFormData,
+    service: serviceParam || "",
+  }));
+  const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const [referenceId, setReferenceId] = useState("");
-
-  useEffect(() => {
-    if (serviceParam) {
-      setFormData((prev) => ({ ...prev, service: serviceParam }));
-    }
-  }, [serviceParam]);
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+    if (errorMessage) {
+      setErrorMessage("");
+      setStatus("idle");
+    }
   };
 
   const validateEmail = (email: string) =>
-    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
 
-  const handleSubmit = async (e: FormEvent) => {
+  const failValidation = (msg: string) => {
+    setStatus("error");
+    setErrorMessage(msg);
+  };
+
+  const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     setErrorMessage("");
 
     if (formData.honeypot) return;
 
     if (!formData.fullName.trim()) {
-      setErrorMessage("Please enter your full name.");
+      failValidation("Please enter your full name.");
+      return;
+    }
+    const phoneDigits = formData.phone.replace(/\D/g, "");
+    if (phoneDigits.length < 10) {
+      failValidation("Please enter a valid 10-digit mobile number.");
       return;
     }
     if (!formData.email.trim() || !validateEmail(formData.email)) {
-      setErrorMessage("Please enter a valid email address.");
-      return;
-    }
-    if (!formData.phone.trim()) {
-      setErrorMessage("Please enter your contact phone / mobile number.");
+      failValidation("Please enter a valid email address.");
       return;
     }
     if (!formData.service) {
-      setErrorMessage("Please select a service requirement.");
+      failValidation("Please select a service requirement.");
       return;
     }
     if (!formData.message.trim()) {
-      setErrorMessage("Please describe your project or service requirement.");
+      failValidation("Please describe your project or service requirement.");
       return;
     }
 
-    setStatus("loading");
+    const refId = `RME-${Date.now().toString(36).toUpperCase()}-${Math.floor(100 + Math.random() * 900)}`;
+    const enquiryText = formatWhatsAppEnquiry(formData, refId);
+    const whatsappUrl = getWhatsAppUrl(companyInfo.whatsapp, enquiryText);
 
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          fullName: formData.fullName,
-          company: formData.company,
-          email: formData.email,
-          phone: formData.phone,
-          service: formData.service,
-          message: formData.message,
-        }),
-      });
+    // Best-effort background log to API without blocking the user-gesture WhatsApp redirect
+    fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      keepalive: true,
+      body: JSON.stringify({
+        fullName: formData.fullName,
+        company: formData.company,
+        email: formData.email,
+        phone: formData.phone,
+        service: formData.service,
+        message: formData.message,
+      }),
+    }).catch(() => {});
 
-      const data = await res.json();
+    setReferenceId(refId);
+    setStatus("success");
 
-      if (!res.ok) {
-        throw new Error(data.error || "Something went wrong. Please try again.");
-      }
-
-      setReferenceId(data.referenceId || `RME-${Date.now().toString(36).toUpperCase()}`);
-      setStatus("success");
-    } catch (err) {
-      setStatus("error");
-      setErrorMessage(
-        err instanceof Error ? err.message : "Submission failed. Please call or WhatsApp us directly."
-      );
+    const opened = window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    if (!opened) {
+      window.location.href = whatsappUrl;
     }
   };
 
-  const whatsappMessage = `Hello M/S Ridhimanvika Enterprises,
-My name is ${formData.fullName || "Client"}${formData.company ? ` from ${formData.company}` : ""}.
-Service Required: ${formData.service || "Contract Services"}
-Contact: ${formData.phone || ""}
-Email: ${formData.email || ""}
-
-Requirement:
-${formData.message || "I would like to enquire about your services."}`;
+  const whatsappMessage = formatWhatsAppEnquiry(formData, referenceId || undefined);
 
   if (status === "success") {
     return (
@@ -126,14 +140,14 @@ ${formData.message || "I would like to enquire about your services."}`;
           <CheckCircle2 size={36} />
         </div>
         <h3 className="text-xl md:text-2xl font-bold text-[#142B45] mb-2" style={{ fontFamily: "var(--font-heading)" }}>
-          Enquiry Submitted Successfully!
+          Enquiry Ready on WhatsApp!
         </h3>
         <p className="text-sm text-[#6B7280] max-w-lg mx-auto leading-relaxed mb-4">
           Thank you for reaching out to <strong>M/S Ridhimanvika Enterprises</strong>. Your enquiry reference is{" "}
           <span className="font-mono font-bold text-[#142B45] bg-[#F5F6F7] px-2 py-0.5 rounded border border-[#E5E7EB]">
             {referenceId}
           </span>
-          . Our team will review your requirements and respond promptly.
+          . Please tap <strong>Send</strong> in WhatsApp to complete your message, or use the button below if WhatsApp did not open automatically.
         </p>
 
         {/* Immediate WhatsApp Connect Button */}
@@ -145,7 +159,7 @@ ${formData.message || "I would like to enquire about your services."}`;
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-lg font-bold text-sm shadow hover:bg-[#20ba5a] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer"
           >
             <WhatsAppIcon size={18} className="fill-white" />
-            <span>Chat on WhatsApp Directly</span>
+            <span>Open WhatsApp &amp; Send Enquiry</span>
           </a>
           <a
             href={`tel:${companyInfo.phone}`}
@@ -160,6 +174,8 @@ ${formData.message || "I would like to enquire about your services."}`;
           type="button"
           onClick={() => {
             setStatus("idle");
+            setErrorMessage("");
+            setReferenceId("");
             setFormData(initialFormData);
           }}
           className="mt-6 text-xs text-[#6B7280] hover:text-[#142B45] underline font-medium block mx-auto"
@@ -301,20 +317,13 @@ ${formData.message || "I would like to enquire about your services."}`;
       <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
         <button
           type="submit"
-          disabled={status === "loading"}
-          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-8 py-3 rounded font-bold text-sm tracking-wide hover:bg-[#1C3A5C] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 shadow-sm"
+          className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-8 py-3 rounded font-bold text-sm tracking-wide hover:bg-[#1C3A5C] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer shadow-sm"
         >
-          {status === "loading" ? (
-            <span>Recording Enquiry...</span>
-          ) : (
-            <>
-              <Send size={15} />
-              <span>Submit Official Enquiry</span>
-            </>
-          )}
+          <Send size={15} />
+          <span>Send Enquiry on WhatsApp</span>
         </button>
         <span className="text-xs text-[#6B7280]">
-          Direct response within business hours guaranteed
+          Redirects to WhatsApp with your enquiry ready to send
         </span>
       </div>
     </form>

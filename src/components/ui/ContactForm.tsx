@@ -319,7 +319,7 @@ function ContactFormInner() {
         </div>
       )}
 
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+      <div className="pt-2">
         <button
           type="submit"
           className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#142B45] text-white px-8 py-3 rounded font-bold text-sm tracking-wide hover:bg-[#1C3A5C] hover:scale-[1.03] hover:shadow-md active:scale-[0.98] transition-all duration-200 cursor-pointer shadow-sm"
@@ -327,9 +327,6 @@ function ContactFormInner() {
           <Send size={15} />
           <span>Send Enquiry</span>
         </button>
-        <span className="text-xs text-[#6B7280]">
-          Redirects to WhatsApp with your enquiry ready to send
-        </span>
       </div>
     </form>
   );

@@ -263,7 +263,7 @@ ${formData.message || "I would like to enquire about your services."}`;
           onChange={handleChange}
           className="w-full px-4 py-2.5 rounded border border-[#E5E7EB] bg-white text-sm text-[#142B45] focus:border-[#142B45] focus:ring-1 focus:ring-[#142B45] transition-colors"
         >
-          <option value="">-- Choose one of our 9 registered activities --</option>
+          <option value="">Choose one of our 9 registered activities</option>
           {services.map((svc) => (
             <option key={svc.slug} value={svc.title}>
               {svc.title}

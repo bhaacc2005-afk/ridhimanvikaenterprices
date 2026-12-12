@@ -25,16 +25,16 @@ export function StructuredData() {
     email: companyInfo.email,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "H.No. 7-3-169, Gangamma Nilayam, Thirumala Garden, Bandlaguda",
-      addressLocality: "Rajendranagar, Ranga Reddy",
+      streetAddress: "Hno 4-23/3/part, Himayath Sagar, Gandipet",
+      addressLocality: "Hyderabad",
       addressRegion: "Telangana",
-      postalCode: "500086",
+      postalCode: "500091",
       addressCountry: "IN",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 17.3315,
-      longitude: 78.401,
+      latitude: 17.3265,
+      longitude: 78.3614,
     },
     areaServed: [
       {
@@ -47,7 +47,7 @@ export function StructuredData() {
       },
       {
         "@type": "AdministrativeArea",
-        name: "Ranga Reddy",
+        name: "Gandipet",
       },
       {
         "@type": "AdministrativeArea",

@@ -205,6 +205,8 @@ export default function ContactPage() {
                   <br />
                   {companyInfo.address.line3}
                   <br />
+                  {companyInfo.address.city} - {companyInfo.address.pincode}
+                  <br />
                   {companyInfo.address.state}, {companyInfo.address.country}
                 </p>
               </div>

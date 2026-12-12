@@ -77,7 +77,7 @@ export function CompanyIntro() {
                       Location
                     </p>
                     <p className="text-navy font-semibold mt-1">
-                      Ranga Reddy, Telangana, India
+                      Gandipet, Hyderabad, Telangana, India
                     </p>
                   </div>
                 </div>

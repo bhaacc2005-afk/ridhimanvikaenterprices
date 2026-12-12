@@ -40,7 +40,7 @@ export default function TermsAndConditionsPage() {
               1. General Information
             </h2>
             <p>
-              This website is operated by <strong>M/S Ridhimanvika Enterprises</strong>, located at Bandlaguda, Rajendranagar, Ranga Reddy, Telangana. By accessing or using this website, you agree to comply with and be bound by the following terms.
+              This website is operated by <strong>M/S Ridhimanvika Enterprises</strong>, located at Hno 4-23/3/part, Himayath Sagar, Gandipet, Hyderabad - 500091, Telangana. By accessing or using this website, you agree to comply with and be bound by the following terms.
             </p>
           </div>
 
@@ -85,7 +85,7 @@ export default function TermsAndConditionsPage() {
               6. Governing Law &amp; Jurisdiction
             </h2>
             <p>
-              These terms and any disputes arising out of the use of this website shall be governed by and construed in accordance with the laws of India. Courts situated in Ranga Reddy District / Hyderabad, Telangana shall have exclusive jurisdiction.
+              These terms and any disputes arising out of the use of this website shall be governed by and construed in accordance with the laws of India. Courts situated in Hyderabad, Telangana shall have exclusive jurisdiction.
             </p>
           </div>
         </div>

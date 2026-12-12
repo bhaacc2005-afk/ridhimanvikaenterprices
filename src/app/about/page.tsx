@@ -9,7 +9,7 @@ import { ShieldCheck, Target, Eye, Building2, Phone, MessageSquare } from "lucid
 export const metadata: Metadata = {
   title: "About Us & Corporate Profile | M/S Ridhimanvika Enterprises",
   description:
-    "Learn about M/S Ridhimanvika Enterprises in Bandlaguda, Rajendranagar, Hyderabad delivering multi-service contracting and business solutions.",
+    "Learn about M/S Ridhimanvika Enterprises in Himayath Sagar, Gandipet, Hyderabad delivering multi-service contracting and business solutions.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/about",
   },
@@ -54,7 +54,7 @@ export default function AboutPage() {
               </h2>
               <div className="mt-6 space-y-4 text-text-dark leading-relaxed">
                 <p>
-                  <strong>M/S Ridhimanvika Enterprises</strong> is a multi-sector contracting and service organization operating in Ranga Reddy District, Telangana.
+                  <strong>M/S Ridhimanvika Enterprises</strong> is a multi-sector contracting and service organization operating in Gandipet, Hyderabad, Telangana.
                 </p>
                 <p className="text-text-muted">
                   Established to meet the multi-disciplinary operational and contracting needs of institutions, private enterprises, commercial premises and governmental entities.

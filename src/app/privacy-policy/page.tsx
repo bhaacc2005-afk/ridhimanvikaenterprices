@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage() {
               1. Introduction
             </h2>
             <p>
-              M/S Ridhimanvika Enterprises (&quot;we&quot;, &quot;us&quot; or &quot;our&quot;) is located at H.No. 7-3-169, Gangamma Nilayam, Thirumala Garden, Bandlaguda, Rajendranagar, Ranga Reddy, Telangana. We are committed to safeguarding the privacy of business representatives, clients and website visitors who engage with us.
+              M/S Ridhimanvika Enterprises (&quot;we&quot;, &quot;us&quot; or &quot;our&quot;) is located at Hno 4-23/3/part, Himayath Sagar, Gandipet, Hyderabad - 500091, Telangana. We are committed to safeguarding the privacy of business representatives, clients and website visitors who engage with us.
             </p>
           </div>
 

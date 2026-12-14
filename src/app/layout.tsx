@@ -86,6 +86,14 @@ export const metadata: Metadata = {
   verification: {
     google: "google-site-verification-placeholder",
   },
+  icons: {
+    icon: [
+      { url: "/favicon.png", type: "image/png", sizes: "512x512" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    shortcut: "/favicon.png",
+    apple: "/favicon.png",
+  },
 };
 
 export default function RootLayout({

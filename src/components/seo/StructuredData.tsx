@@ -17,7 +17,7 @@ export function StructuredData() {
       "RME",
     ],
     url: siteUrl,
-    logo: `${siteUrl}/images/transport/road-carrier-highway-container.jpg`,
+    logo: `${siteUrl}/favicon.png`,
     image: `${siteUrl}/images/transport/road-carrier-highway-container.jpg`,
     description:
       "Ridhimanvika Enterprises provides commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, housekeeping, security, electrical & civil contracting and medical distribution.",

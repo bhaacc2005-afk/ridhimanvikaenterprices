@@ -6,9 +6,9 @@ import { ContactForm } from "@/components/ui/ContactForm";
 import { MapPin, Phone, Mail, Clock, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact Us & Business Enquiries | M/S Ridhimanvika Enterprises",
+  title: "Contact Us & Business Enquiries",
   description:
-    "Official contact desk for M/S Ridhimanvika Enterprises. Connect directly for tenders, service contracts, manpower supply, transport or distribution enquiries. Call +91 96768 98930 or email ridhimanvikaenterprises@gmail.com.",
+    "Contact Ridhimanvika Enterprises for tenders, service contracts, manpower supply, transport or distribution enquiries. Call +91 96768 98930 or email ridhimanvikaenterprises@gmail.com.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/contact",
   },
@@ -34,7 +34,7 @@ export default function ContactPage() {
               Contact &amp; Corporate Enquiries
             </h1>
             <p className="mt-4 text-base md:text-lg text-gray-200 leading-relaxed">
-              Connect directly with our management team to discuss tenders, corporate service requirements or institutional contracting.
+              Connect directly with the Ridhimanvika Enterprises team to discuss tenders, corporate service requirements or institutional contracting.
             </p>
           </div>
         </div>
@@ -55,7 +55,7 @@ export default function ContactPage() {
                   Direct Communication Channels
                 </h2>
                 <p className="text-[#6B7280] text-sm leading-relaxed">
-                  For immediate service enquiries, tender proposals or contract discussions, please contact our management team directly via telephone or official email:
+                  Get in touch with Ridhimanvika Enterprises for immediate service enquiries, tender proposals or contract discussions via telephone, WhatsApp or official email:
                 </p>
               </div>
 
@@ -197,7 +197,7 @@ export default function ContactPage() {
                   Business Address
                 </h3>
                 <p className="text-sm text-[#343A40] leading-relaxed">
-                  <strong>M/S RIDHIMANVIKA ENTERPRISES</strong>
+                  <strong>Ridhimanvika Enterprises</strong>
                   <br />
                   {companyInfo.address.line1}
                   <br />

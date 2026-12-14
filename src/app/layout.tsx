@@ -10,11 +10,11 @@ const siteUrl = "https://www.ridhimanvikaenterprises.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Ridhimanvika Enterprises | Official Website | Multi-Service Contracting & Logistics",
+    default: "Ridhimanvika Enterprises | Official Website",
     template: "%s | Ridhimanvika Enterprises",
   },
   description:
-    "Official website of M/S Ridhimanvika Enterprises. Premier provider of commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, corporate housekeeping, security personnel, electrical & civil contracting and medical distribution in Hyderabad, Telangana and across India.",
+    "Welcome to Ridhimanvika Enterprises. Visit our official website to explore our services, learn about our business and get in touch with our team.",
   keywords: [
     "Ridhimanvika Enterprises",
     "M/S Ridhimanvika Enterprises",
@@ -41,20 +41,17 @@ export const metadata: Metadata = {
     "multi service contracting company India",
   ],
   authors: [{ name: "Ridhimanvika Enterprises", url: siteUrl }],
-  creator: "M/S Ridhimanvika Enterprises",
-  publisher: "M/S Ridhimanvika Enterprises",
+  creator: "Ridhimanvika Enterprises",
+  publisher: "Ridhimanvika Enterprises",
   formatDetection: {
     telephone: true,
     email: true,
     address: true,
   },
-  alternates: {
-    canonical: siteUrl,
-  },
   openGraph: {
-    title: "Ridhimanvika Enterprises | Multi-Service Contracting & Logistics",
+    title: "Ridhimanvika Enterprises | Official Website",
     description:
-      "M/S Ridhimanvika Enterprises delivers verified transportation, manpower staffing, housekeeping, electrical & civil works and medical distribution.",
+      "Welcome to Ridhimanvika Enterprises. Visit our official website to explore our services, learn about our business and get in touch with our team.",
     url: siteUrl,
     siteName: "Ridhimanvika Enterprises",
     locale: "en_IN",
@@ -64,7 +61,7 @@ export const metadata: Metadata = {
         url: "/images/transport/road-carrier-highway-container.jpg",
         width: 1200,
         height: 630,
-        alt: "M/S Ridhimanvika Enterprises - Corporate Operations & Logistics",
+        alt: "Ridhimanvika Enterprises - Official Website",
       },
     ],
   },
@@ -72,7 +69,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Ridhimanvika Enterprises | Official Website",
     description:
-      "Multi-service contracting enterprise delivering commercial transport, manpower, facility housekeeping, civil & electrical contract works.",
+      "Welcome to Ridhimanvika Enterprises. Visit our official website to explore our services, learn about our business and get in touch with our team.",
     images: ["/images/transport/road-carrier-highway-container.jpg"],
   },
   robots: {
@@ -105,7 +102,6 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
           rel="stylesheet"
         />
-        <link rel="canonical" href={siteUrl} />
       </head>
       <body className="min-h-screen flex flex-col antialiased">
         <StructuredData />

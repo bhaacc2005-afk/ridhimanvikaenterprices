@@ -3,9 +3,12 @@ import Link from "next/link";
 import { companyInfo } from "@/data/company";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | M/S Ridhimanvika Enterprises",
+  title: "Privacy Policy",
   description:
-    "Privacy policy and data protection practices of M/S Ridhimanvika Enterprises.",
+    "Privacy policy and data protection practices of Ridhimanvika Enterprises.",
+  alternates: {
+    canonical: "https://www.ridhimanvikaenterprises.com/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {

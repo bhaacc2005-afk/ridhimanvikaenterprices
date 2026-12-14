@@ -21,21 +21,20 @@ export function Hero() {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 lg:py-40">
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded bg-white/10 border border-white/15 text-[#B99656] text-sm sm:text-base md:text-lg lg:text-xl font-bold uppercase tracking-[0.12em] sm:tracking-[0.15em] mb-4">
-            M/S Ridhimanvika Enterprises
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded bg-white/10 border border-white/15 text-[#B99656] text-xs sm:text-sm font-bold uppercase tracking-[0.14em] mb-4">
+            Ridhimanvika Enterprises
           </div>
           <h1
             className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-bold text-white leading-tight tracking-tight mt-2"
             style={{ fontFamily: "var(--font-heading)", color: "#FFFFFF" }}
           >
-            Reliable Services.
-            <br />
-            Responsible Execution.
-            <br />
-            Lasting Partnerships.
+            Welcome to Ridhimanvika Enterprises
           </h1>
-          <p className="mt-6 text-base md:text-lg text-gray-200 leading-relaxed max-w-2xl">
-            M/S Ridhimanvika Enterprises delivers integrated commercial transportation, road carrier solutions, manpower staffing, corporate housekeeping, security, electrical &amp; civil works across Telangana and India.
+          <p className="mt-4 text-lg sm:text-xl font-semibold text-[#B99656] tracking-wide">
+            Reliable Services. Responsible Execution. Lasting Partnerships.
+          </p>
+          <p className="mt-4 text-base md:text-lg text-gray-200 leading-relaxed max-w-2xl">
+            Ridhimanvika Enterprises delivers integrated commercial transportation, road carrier solutions, manpower staffing, corporate housekeeping, security, electrical &amp; civil works across Telangana and India.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4">
             <Button href="/contact" variant="gold" size="lg">

@@ -21,7 +21,7 @@ export function Footer() {
               Ridhimanvika Enterprises
             </h3>
             <p className="text-gray-400 text-sm leading-relaxed mb-5">
-              Providing multi-service contracting and business solutions across
+              Ridhimanvika Enterprises provides multi-service contracting and business solutions across
               transportation, manpower, facility management and more.
             </p>
             <div className="flex items-start gap-2 text-gray-400 text-sm">
@@ -131,7 +131,7 @@ export function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
           <div className="flex flex-col md:flex-row items-center justify-between gap-3">
             <p className="text-gray-500 text-xs">
-              &copy; 2024 M/S Ridhimanvika Enterprises. All rights reserved.
+              &copy; 2026 Ridhimanvika Enterprises. All rights reserved.
             </p>
             <div className="flex items-center gap-6">
               <Link

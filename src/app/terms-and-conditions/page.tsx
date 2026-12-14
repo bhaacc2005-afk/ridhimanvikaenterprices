@@ -2,9 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Terms and Conditions | M/S Ridhimanvika Enterprises",
+  title: "Terms and Conditions",
   description:
-    "Terms and conditions governing the use of the M/S Ridhimanvika Enterprises website and commercial engagement terms.",
+    "Terms and conditions governing the use of the Ridhimanvika Enterprises website and commercial engagement terms.",
+  alternates: {
+    canonical: "https://www.ridhimanvikaenterprises.com/terms-and-conditions",
+  },
 };
 
 export default function TermsAndConditionsPage() {

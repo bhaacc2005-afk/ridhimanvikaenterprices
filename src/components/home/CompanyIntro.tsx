@@ -53,7 +53,7 @@ export function CompanyIntro() {
                       Enterprise
                     </p>
                     <p className="text-navy font-semibold mt-1">
-                      M/S Ridhimanvika Enterprises
+                      Ridhimanvika Enterprises
                     </p>
                   </div>
                   <div className="border-l-2 border-gold pl-5">

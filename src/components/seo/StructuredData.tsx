@@ -20,7 +20,7 @@ export function StructuredData() {
     logo: `${siteUrl}/images/transport/road-carrier-highway-container.jpg`,
     image: `${siteUrl}/images/transport/road-carrier-highway-container.jpg`,
     description:
-      "M/S Ridhimanvika Enterprises provides commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, housekeeping, security, electrical & civil contracting and medical distribution.",
+      "Ridhimanvika Enterprises provides commercial transportation, goods transport agency (GTA), road carrier services, manpower supply, housekeeping, security, electrical & civil contracting and medical distribution.",
     telephone: companyInfo.phone,
     email: companyInfo.email,
     address: {
@@ -77,7 +77,7 @@ export function StructuredData() {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Business Activities & Contract Services",
-      itemListElement: services.map((svc, index) => ({
+      itemListElement: services.map((svc) => ({
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
@@ -97,9 +97,9 @@ export function StructuredData() {
     "@id": `${siteUrl}/#website`,
     url: siteUrl,
     name: "Ridhimanvika Enterprises",
-    alternateName: "M/S Ridhimanvika Enterprises Official Website",
+    alternateName: "Ridhimanvika Enterprises | Official Website",
     description:
-      "Official website of M/S Ridhimanvika Enterprises - Multi-service contracting, transport, manpower, facility management and distribution.",
+      "Welcome to Ridhimanvika Enterprises. Visit our official website to explore our services, learn about our business and get in touch with our team.",
     publisher: {
       "@id": `${siteUrl}/#organization`,
     },

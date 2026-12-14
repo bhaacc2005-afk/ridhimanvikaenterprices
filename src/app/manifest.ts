@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Ridhimanvika Enterprises",
     short_name: "Ridhimanvika",
     description:
-      "Official website of M/S Ridhimanvika Enterprises - Multi-service contracting, transport, manpower, facility management and distribution.",
+      "Welcome to Ridhimanvika Enterprises. Visit our official website to explore our services, learn about our business and get in touch with our team.",
     start_url: "/",
     display: "standalone",
     background_color: "#142B45",

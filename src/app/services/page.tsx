@@ -8,9 +8,9 @@ import { Button } from "@/components/ui/Button";
 import { CheckCircle2, Truck, Users, ShieldCheck, Sparkles, HardHat, Zap, Stethoscope, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Business Activities & Services | M/S Ridhimanvika Enterprises",
+  title: "Business Activities & Services",
   description:
-    "Comprehensive details on all 9 business activities of M/S Ridhimanvika Enterprises including transport, road carriers, GTA, manpower staffing, housekeeping, electrical, civil and medical distribution.",
+    "Explore the services offered by Ridhimanvika Enterprises including transport, road carriers, GTA, manpower staffing, housekeeping, security, electrical, civil and medical distribution.",
   alternates: {
     canonical: "https://www.ridhimanvikaenterprises.com/services",
   },

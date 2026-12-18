@@ -88,11 +88,11 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: "/favicon.png", type: "image/png", sizes: "512x512" },
-      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.png?v=3", type: "image/png", sizes: "192x192" },
+      { url: "/favicon.ico?v=3", sizes: "48x48" },
     ],
-    shortcut: "/favicon.png",
-    apple: "/favicon.png",
+    shortcut: "/favicon.png?v=3",
+    apple: "/icon-512.png?v=3",
   },
 };
 
@@ -110,6 +110,10 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
           rel="stylesheet"
         />
+        <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=3" />
+        <link rel="icon" type="image/x-icon" sizes="48x48" href="/favicon.ico?v=3" />
+        <link rel="shortcut icon" href="/favicon.png?v=3" />
+        <link rel="apple-touch-icon" sizes="512x512" href="/icon-512.png?v=3" />
       </head>
       <body className="min-h-screen flex flex-col antialiased">
         <StructuredData />
